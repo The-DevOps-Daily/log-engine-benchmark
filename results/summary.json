@@ -36,7 +36,11 @@
         "cpu_cores_mean": 0.009,
         "anon_mb_mean": 4579.0,
         "file_mb_mean": 406.0,
-        "samples": 179
+        "samples": 179,
+        "anon_mb_first_last": [
+          4579.0,
+          4579.0
+        ]
       },
       "disk": {
         "settle_bytes": 4742692631,
@@ -301,7 +305,8 @@
             "reset_ms_p50": 55592.5
           }
         }
-      }
+      },
+      "reset_ms_all_p50": 54814.5
     },
     "loki": {
       "ingest": {
@@ -328,7 +333,11 @@
         "cpu_cores_mean": 0.014,
         "anon_mb_mean": 575.235,
         "file_mb_mean": 2002.0,
-        "samples": 179
+        "samples": 179,
+        "anon_mb_first_last": [
+          898.0,
+          246.0
+        ]
       },
       "disk": {
         "settle_bytes": 1998462328,
@@ -594,7 +603,8 @@
             "reset_ms_p50": 18950.5
           }
         }
-      }
+      },
+      "reset_ms_all_p50": 19164.0
     },
     "oo": {
       "ingest": {
@@ -621,7 +631,11 @@
         "cpu_cores_mean": 0.005,
         "anon_mb_mean": 499.324,
         "file_mb_mean": 288.0,
-        "samples": 179
+        "samples": 179,
+        "anon_mb_first_last": [
+          499.0,
+          499.0
+        ]
       },
       "disk": {
         "settle_bytes": 4616324524,
@@ -887,7 +901,8 @@
             "reset_ms_p50": 5893.5
           }
         }
-      }
+      },
+      "reset_ms_all_p50": 6045.5
     }
   },
   "code_stamp": "0b6b44f839cca9f8",

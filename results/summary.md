@@ -14,10 +14,10 @@ Dataset: 30,000,000 lines, 12.25 GB raw NDJSON, seed 20261222, sha256 `21b881113
 | Disk, final, allocated (GB) | 4.74 | 2.00 | 2.64 |
 | Raw / final disk | 2.6x | 6.1x | 4.6x |
 | Engine CPU during ingest, mean / p95 (cores of 4) | 3.67 / 3.97 | 3.30 / 3.67 | 3.91 / 3.98 |
-| Anonymous memory during ingest, mean / peak (MB) | 4,605 / 4,622 | 1,478 / 1,974 | 2,164 / 2,909 |
-| Page cache charged to the engine, peak during ingest (MB) | 2,710 | 5,821 | 2,284 |
+| Anonymous memory during ingest, mean / peak (MiB) | 4,605 / 4,622 | 1,478 / 1,974 | 2,164 / 2,909 |
+| Page cache charged to the engine, peak during ingest (MiB) | 2,710 | 5,821 | 2,284 |
 | CPU idle, final (cores) | 0.009 | 0.014 | 0.005 |
-| Anonymous memory idle, final (MB) | 4,579 | 575 | 499 |
+| Anonymous memory idle, final, mean of 180 s (MiB) | 4,579 | 575 | 499 |
 | Load generator CPU without steal, mean / p95 (cores of 2) | 0.12 / 0.26 | 1.03 / 1.37 | 0.50 / 0.88 |
 | Retries / failed docs | 0 / 0 | 0 / 0 | 0 / 0 |
 | Steal on the engine during ingest (%) | 3.8 | 2.2 | 2.8 |
@@ -52,9 +52,9 @@ Final disk breakdown: Elasticsearch indices 4.74 GB (measured 2026-12-19T02:22:5
 
 ## Method checks
 
-- Elasticsearch: worst warm drift (median of last 10 rounds / first 10) 0.51 on q5_top_uris; highest warm CV 0.68 on q7_request_id; cold reset (stop, drop, start, ready, drop) median 54.9 s.
-- Loki: worst warm drift (median of last 10 rounds / first 10) 2.13 on q3_hour_count; highest warm CV 0.35 on q3_hour_count; cold reset (stop, drop, start, ready, drop) median 19.1 s.
-- OpenObserve: worst warm drift (median of last 10 rounds / first 10) 0.88 on q1_status_502; highest warm CV 0.32 on q2_fulltext; cold reset (stop, drop, start, ready, drop) median 6.1 s.
+- Elasticsearch: worst warm drift (median of last 10 rounds / first 10) 0.51 on q5_top_uris; highest warm CV 0.68 on q7_request_id; cold reset (stop, drop, start, ready, drop) median of all 80 resets 54.8 s; idle anonymous memory first/last sample 4,579/4,579 MiB.
+- Loki: worst warm drift (median of last 10 rounds / first 10) 2.13 on q3_hour_count; highest warm CV 0.35 on q3_hour_count; cold reset (stop, drop, start, ready, drop) median of all 80 resets 19.2 s; idle anonymous memory first/last sample 898/246 MiB.
+- OpenObserve: worst warm drift (median of last 10 rounds / first 10) 0.88 on q1_status_502; highest warm CV 0.32 on q2_fulltext; cold reset (stop, drop, start, ready, drop) median of all 80 resets 6.0 s; idle anonymous memory first/last sample 499/499 MiB.
 
 ## Side checks (separate runs, not in the tables above)
 

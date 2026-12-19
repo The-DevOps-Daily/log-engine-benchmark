@@ -186,6 +186,9 @@ def main():
         for phase in ("check", "warm", "cold"):
             for qid, st in load_phase(e, phase, sha, code_stamps, rounds[phase]).items():
                 s["queries"].setdefault(qid, {})[phase] = st
+        _, cold_rows = read_run(os.path.join(RAW, f"{e}-cold.csv"))
+        s["reset_ms_all_p50"] = statistics.median(float(r["reset_ms"]) for r in cold_rows if r["reset_ms"] not in ("", "NaN"))
+        s["idle"]["anon_mb_first_last"] = [fidle[0]["anon_mb"], fidle[-1]["anon_mb"]]
         summary["engines"][e] = s
 
     if len(code_stamps) != 1:
@@ -256,10 +259,10 @@ def main():
         ("Disk, final, allocated (GB)", lambda s: f"{s['disk']['bytes'] / 1e9:.2f}"),
         ("Raw / final disk", lambda s: f"{s['disk']['raw_to_disk_ratio']:.1f}x"),
         ("Engine CPU during ingest, mean / p95 (cores of 4)", lambda s: f"{s['ingest']['cpu_cores_mean']:.2f} / {s['ingest']['cpu_cores_p95']:.2f}"),
-        ("Anonymous memory during ingest, mean / peak (MB)", lambda s: f"{s['ingest']['anon_mb_mean']:,.0f} / {s['ingest']['anon_mb_peak']:,.0f}"),
-        ("Page cache charged to the engine, peak during ingest (MB)", lambda s: f"{s['ingest']['file_mb_peak']:,.0f}"),
+        ("Anonymous memory during ingest, mean / peak (MiB)", lambda s: f"{s['ingest']['anon_mb_mean']:,.0f} / {s['ingest']['anon_mb_peak']:,.0f}"),
+        ("Page cache charged to the engine, peak during ingest (MiB)", lambda s: f"{s['ingest']['file_mb_peak']:,.0f}"),
         ("CPU idle, final (cores)", lambda s: f"{s['idle']['cpu_cores_mean']:.3f}"),
-        ("Anonymous memory idle, final (MB)", lambda s: f"{s['idle']['anon_mb_mean']:,.0f}"),
+        ("Anonymous memory idle, final, mean of 180 s (MiB)", lambda s: f"{s['idle']['anon_mb_mean']:,.0f}"),
         ("Load generator CPU without steal, mean / p95 (cores of 2)", lambda s: f"{s['ingest']['loadgen_cpu_cores_mean']:.2f} / {s['ingest']['loadgen_cpu_cores_p95']:.2f}"),
         ("Retries / failed docs", lambda s: f"{s['ingest']['retries']} / {s['ingest']['failed_docs']}"),
         ("Steal on the engine during ingest (%)", lambda s: f"{s['ingest']['steal_pct_mean']:.1f}"),
@@ -288,9 +291,9 @@ def main():
         dr = {qid: st["warm"]["drift_last10_over_first10"] for qid, st in E[e]["queries"].items()}
         worst = max(dr.items(), key=lambda kv: abs(kv[1] - 1))
         cv = max(((qid, st["warm"]["cv"]) for qid, st in E[e]["queries"].items()), key=lambda kv: kv[1])
-        resets = statistics.median(st["cold"]["reset_ms_p50"] for st in E[e]["queries"].values())
+        resets = E[e]["reset_ms_all_p50"]
         L.append(f"- {n}: worst warm drift (median of last 10 rounds / first 10) {worst[1]:.2f} on {worst[0]}; "
-                 f"highest warm CV {cv[1]:.2f} on {cv[0]}; cold reset (stop, drop, start, ready, drop) median {resets / 1000:.1f} s.")
+                 f"highest warm CV {cv[1]:.2f} on {cv[0]}; cold reset (stop, drop, start, ready, drop) median of all {len([1 for st in E[e]['queries'].values()]) * 10} resets {resets / 1000:.1f} s; idle anonymous memory first/last sample {E[e]['idle']['anon_mb_first_last'][0]:,.0f}/{E[e]['idle']['anon_mb_first_last'][1]:,.0f} MiB.")
     if side:
         L.append("\n## Side checks (separate runs, not in the tables above)\n")
         L.append("| Run | Query | p50 (ms) | p95 or max (ms) | Main run p50 (ms) |")

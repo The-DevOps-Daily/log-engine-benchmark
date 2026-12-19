@@ -1,0 +1,31 @@
+Setup problems found before the timed run, copied from the terminal of the run on 2026-12-18 (UTC).
+The containers were destroyed with the droplets, so their full logs are not kept.
+
+1. OpenObserve v1.2.0, first start, 2026-12-18 22:17 UTC: the container exited.
+   thread '<unnamed>' (12) panicked at src/jobs/src/job/mod.rs:513:13:
+   ZO_ROOT_USER_PASSWORD is too weak: Password must be 8-128 characters and contain at least one lowercase letter, one uppercase letter, one digit, and one special character.
+   Fix: a password with upper case, lower case, a digit and a symbol.
+
+2. Smoke run: 300,000 lines (same generator and seed, -lines 300000), 10,000 lines per request, 8 workers.
+   Loki 3.7.11 with the vendor's Docker config rejected every push:
+   giving up after 30 attempts: <nil> 500 rpc error: code = ResourceExhausted desc = grpc: received message larger than max (4540259 vs. 4194304)
+   Fix: grpc_server_max_recv_msg_size / grpc_server_max_send_msg_size and the ingester client limits raised to 104857600 (engines/loki/loki.yaml).
+
+3. Same smoke run, Loki after the gRPC fix, still 8 workers. Each 10,000-line batch covered about 48 minutes
+   of the 300,000-line dataset, so 8 batches in flight spanned about 6.4 hours:
+   entry with timestamp 2026-12-17 00:14:45.299 +0000 UTC ignored, reason: 'entry too far behind, entry timestamp is: 2026-12-17T00:14:45Z, oldest acceptable timestamp is: 2026-12-17T09:10:59Z',
+   user 'fake', total ignored: 31 out of 31 for stream: {app="auth", env="prod", instance="web-06", kind="app", service_name="auth"}
+   The smoke run used 1 worker for Loki after a wipe. In the 30M-line run, 8 batches span about 4 minutes, and the
+   full run had 0 retries and 0 failed documents on all three engines (see *-ingest.json).
+
+4. All three engines then passed one correctness pass on the smoke dataset (24 of 24 answers). The engines were
+   wiped (container removed, data directory deleted, page cache dropped) before the 30M-line run.
+
+5. OpenObserve stream stats when the settle loop ended (oo-disk.txt): doc_num 28,840,000 of 30,000,000, with
+   1.04 GB of WAL on disk. Stats at 02:22 UTC (oo-final-disk.txt): doc_num 30,000,000. OpenObserve's stats report
+   sizes in MiB (compressed_size 957.48 = 1.004 GB, index_size 1087.49 = 1.140 GB; the index directory measured
+   1,140,514,816 bytes).
+
+6. OpenObserve's settled warm phase started at 01:27 UTC (oo-warm.csv header), more than 2 hours after the last
+   write at 23:05 UTC. A manual `du -s -B1 /data/oo` at about 01:27 UTC read 2,639,544,320 bytes; the final
+   measurement at 02:22 UTC read 2,639,745,024.
