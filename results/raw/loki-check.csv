@@ -1,0 +1,10 @@
+# engine=loki phase=warm dataset_sha256=21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953 code_stamp=0b6b44f839cca9f8 started=2026-12-18T23:30:06Z
+engine,phase,round,query,ms,engine_ms,ok,http,reset_ms,detail
+loki,warm,0,q2_fulltext,22520.13,22503.60,true,200,NaN,got=224914 want=224914
+loki,warm,0,q7_request_id,19032.54,19030.47,true,200,NaN,docs=1
+loki,warm,0,q4_top_status,36545.79,36543.42,true,200,NaN,top=200:19892746
+loki,warm,0,q8_checkout_tail,38.67,33.18,true,200,NaN,docs=100
+loki,warm,0,q5_top_uris,38320.83,38317.33,true,200,NaN,top=/:5458548
+loki,warm,0,q3_hour_count,2159.32,2156.50,true,200,NaN,got=1991462 want=1991462
+loki,warm,0,q6_regex,22837.32,22833.98,true,200,NaN,got=1275116 want=1275116
+loki,warm,0,q1_status_502,18358.98,18356.32,true,200,NaN,got=127954 want=127954

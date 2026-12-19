@@ -1,0 +1,3 @@
+wrote 30000000 lines, 12254127416 bytes, 330 distinct uris
+gen_seconds=183
+-rw-r--r-- 1 root root 12254127416 Dec 18 22:37 /data/dataset.ndjson

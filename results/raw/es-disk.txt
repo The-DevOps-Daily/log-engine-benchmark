@@ -1,0 +1,16 @@
+# du -sb /data/es and children after settle
+4742692631	/data/es
+125943	/data/es/_state
+4742566484	/data/es/indices
+0	/data/es/node.lock
+114	/data/es/nodes
+90	/data/es/snapshot_cache
+index                                    docs.count store.size pri.store.size
+.ds-logs-nginx-default-2026.12.18-000001   30000000 4742528053     4742528053
+segments: 39
+{"mode":"logsdb","source":"STORED","codec":"best_compression","sort":["host.name","@timestamp"],"refresh":"1s","shards":"1"}
+
+"basic"
+{"number":"9.6.0","build_flavor":"default","build_type":"docker","build_hash":"652adcbb4f0ec11fa3948fb0a1a1192149dcc5cf","build_date":"2026-12-01T21:35:14.664057884Z","build_snapshot":false,"lucene_version":"10.5.2","minimum_wire_compatibility_version":"8.19.0","minimum_index_compatibility_version":"8.0.0"}
+4164943872
+docker.elastic.co/elasticsearch/elasticsearch:9.6.0 sha256:af6b869f3145a0f58406a780a6a212e50f54ab52f7eee94b402790d45858cb17

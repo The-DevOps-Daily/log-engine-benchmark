@@ -1,0 +1,18 @@
+# 2026-12-19T02:22:56Z final allocated bytes (du -s -B1) of /data/oo and children; apparent sizes prefixed
+2639745024	/data/oo
+4096	/data/oo/cache
+7053312	/data/oo/db
+59449344	/data/oo/mmdb
+2573115392	/data/oo/stream
+4096	/data/oo/tmp
+114688	/data/oo/wal
+apparent 3159039492	/data/oo
+{"created_at":1797465600003000,"doc_time_min":1797465600003000,"doc_time_max":1797551999992000,"doc_num":30000000,"file_num":27,"storage_size":11369.557880401611,"compressed_size":957.4814081192017,"index_size":1087.4862279891968,"mindex_size":0.0}
+part 1140514816	/data/oo/stream/files/default/index/nginx_logs
+part 1431998464	/data/oo/stream/files/default/logs/nginx
+wal /data/oo/wal/logs/0/_meta/logs/:
+wal total 4
+wal -rw-r--r-- 1 root root 520093696 Dec 19 02:08 1797644375840723.wal
+wal 
+wal /data/oo/wal/logs/0/default/logs/:
+wal total 0

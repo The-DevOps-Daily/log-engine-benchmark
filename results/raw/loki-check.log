@@ -1,0 +1,8 @@
+2026/12/18 23:30:28 loki warm r0 q2_fulltext 22520.1 ms ok=true got=224914 want=224914
+2026/12/18 23:30:47 loki warm r0 q7_request_id 19032.5 ms ok=true docs=1
+2026/12/18 23:31:24 loki warm r0 q4_top_status 36545.8 ms ok=true top=200:19892746
+2026/12/18 23:31:24 loki warm r0 q8_checkout_tail 38.7 ms ok=true docs=100
+2026/12/18 23:32:02 loki warm r0 q5_top_uris 38320.8 ms ok=true top=/:5458548
+2026/12/18 23:32:04 loki warm r0 q3_hour_count 2159.3 ms ok=true got=1991462 want=1991462
+2026/12/18 23:32:27 loki warm r0 q6_regex 22837.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:32:46 loki warm r0 q1_status_502 18359.0 ms ok=true got=127954 want=127954

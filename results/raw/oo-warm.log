@@ -1,0 +1,256 @@
+2026/12/19 01:27:39 oo warmup r0 q2_fulltext 37.3 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:39 oo warmup r0 q7_request_id 83.4 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:40 oo warmup r0 q5_top_uris 893.9 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:40 oo warmup r0 q4_top_status 660.0 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:40 oo warmup r0 q1_status_502 176.2 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:40 oo warmup r0 q3_hour_count 13.7 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:40 oo warmup r0 q8_checkout_tail 39.9 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:41 oo warmup r0 q6_regex 963.6 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:42 oo warmup r1 q6_regex 977.9 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:42 oo warmup r1 q2_fulltext 26.2 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:42 oo warmup r1 q3_hour_count 12.7 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:43 oo warmup r1 q5_top_uris 862.1 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:43 oo warmup r1 q8_checkout_tail 59.8 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:44 oo warmup r1 q1_status_502 205.1 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:44 oo warmup r1 q4_top_status 712.0 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:44 oo warmup r1 q7_request_id 57.2 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:44 oo warm r0 q3_hour_count 13.6 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:45 oo warm r0 q1_status_502 187.3 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:45 oo warm r0 q5_top_uris 896.6 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:45 oo warm r0 q2_fulltext 22.5 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:46 oo warm r0 q7_request_id 61.3 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:46 oo warm r0 q8_checkout_tail 37.0 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:46 oo warm r0 q4_top_status 687.0 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:47 oo warm r0 q6_regex 962.6 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:47 oo warm r1 q1_status_502 246.2 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:49 oo warm r1 q6_regex 1066.6 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:49 oo warm r1 q8_checkout_tail 49.6 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:49 oo warm r1 q7_request_id 92.9 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:49 oo warm r1 q3_hour_count 13.3 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:49 oo warm r1 q4_top_status 742.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:50 oo warm r1 q5_top_uris 915.0 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:50 oo warm r1 q2_fulltext 34.8 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:50 oo warm r2 q3_hour_count 11.9 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:51 oo warm r2 q4_top_status 720.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:51 oo warm r2 q7_request_id 85.6 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:52 oo warm r2 q6_regex 1078.4 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:52 oo warm r2 q2_fulltext 19.8 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:52 oo warm r2 q1_status_502 201.9 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:53 oo warm r2 q5_top_uris 902.2 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:53 oo warm r2 q8_checkout_tail 39.7 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:53 oo warm r3 q2_fulltext 27.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:54 oo warm r3 q4_top_status 682.6 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:54 oo warm r3 q8_checkout_tail 40.4 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:54 oo warm r3 q7_request_id 63.0 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:55 oo warm r3 q5_top_uris 849.9 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:56 oo warm r3 q6_regex 1012.7 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:56 oo warm r3 q3_hour_count 12.9 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:56 oo warm r3 q1_status_502 191.1 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:57 oo warm r4 q1_status_502 217.0 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:57 oo warm r4 q6_regex 942.4 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:58 oo warm r4 q4_top_status 694.0 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:58 oo warm r4 q2_fulltext 20.6 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:59 oo warm r4 q5_top_uris 880.5 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:59 oo warm r4 q3_hour_count 12.9 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:59 oo warm r4 q8_checkout_tail 42.5 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:59 oo warm r4 q7_request_id 82.0 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:59 oo warm r5 q7_request_id 66.4 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:27:59 oo warm r5 q3_hour_count 12.5 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:00 oo warm r5 q5_top_uris 1176.1 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:01 oo warm r5 q2_fulltext 60.0 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:02 oo warm r5 q6_regex 1280.6 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:02 oo warm r5 q1_status_502 308.2 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:03 oo warm r5 q4_top_status 869.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:03 oo warm r5 q8_checkout_tail 54.3 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:03 oo warm r6 q1_status_502 255.0 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:04 oo warm r6 q6_regex 1058.9 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:04 oo warm r6 q7_request_id 67.7 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:05 oo warm r6 q4_top_status 835.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:05 oo warm r6 q2_fulltext 24.8 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:05 oo warm r6 q3_hour_count 12.5 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:06 oo warm r6 q5_top_uris 973.3 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:06 oo warm r6 q8_checkout_tail 46.8 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:06 oo warm r7 q2_fulltext 23.6 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:07 oo warm r7 q5_top_uris 967.9 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:07 oo warm r7 q3_hour_count 13.2 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:08 oo warm r7 q1_status_502 286.0 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:08 oo warm r7 q8_checkout_tail 56.4 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:09 oo warm r7 q4_top_status 1056.5 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:10 oo warm r7 q6_regex 1158.3 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:10 oo warm r7 q7_request_id 110.2 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:11 oo warm r8 q6_regex 1123.8 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:11 oo warm r8 q8_checkout_tail 43.3 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:12 oo warm r8 q5_top_uris 920.3 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:12 oo warm r8 q7_request_id 69.7 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:12 oo warm r8 q2_fulltext 28.2 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:12 oo warm r8 q3_hour_count 10.3 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:12 oo warm r8 q1_status_502 201.8 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:13 oo warm r8 q4_top_status 688.9 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:13 oo warm r9 q7_request_id 69.9 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:13 oo warm r9 q2_fulltext 24.2 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:13 oo warm r9 q1_status_502 235.3 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:14 oo warm r9 q4_top_status 738.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:14 oo warm r9 q3_hour_count 19.2 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:14 oo warm r9 q8_checkout_tail 62.1 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:15 oo warm r9 q5_top_uris 1024.2 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:16 oo warm r9 q6_regex 991.5 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:17 oo warm r10 q4_top_status 641.7 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:17 oo warm r10 q1_status_502 191.0 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:18 oo warm r10 q5_top_uris 869.6 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:18 oo warm r10 q3_hour_count 10.8 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:18 oo warm r10 q8_checkout_tail 42.6 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:18 oo warm r10 q7_request_id 54.6 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:18 oo warm r10 q2_fulltext 21.5 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:19 oo warm r10 q6_regex 990.2 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:19 oo warm r11 q7_request_id 64.0 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:19 oo warm r11 q8_checkout_tail 39.4 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:19 oo warm r11 q1_status_502 234.6 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:20 oo warm r11 q6_regex 1005.2 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:21 oo warm r11 q4_top_status 657.0 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:21 oo warm r11 q2_fulltext 21.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:21 oo warm r11 q3_hour_count 10.5 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:22 oo warm r11 q5_top_uris 855.2 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:23 oo warm r12 q6_regex 940.1 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:24 oo warm r12 q4_top_status 678.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:24 oo warm r12 q2_fulltext 20.5 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:24 oo warm r12 q5_top_uris 831.3 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:24 oo warm r12 q7_request_id 58.9 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:25 oo warm r12 q1_status_502 200.4 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:25 oo warm r12 q3_hour_count 11.6 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:25 oo warm r12 q8_checkout_tail 40.5 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:25 oo warm r13 q7_request_id 60.1 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:26 oo warm r13 q5_top_uris 784.7 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:26 oo warm r13 q4_top_status 638.2 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:27 oo warm r13 q6_regex 930.4 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:27 oo warm r13 q3_hour_count 10.3 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:27 oo warm r13 q2_fulltext 23.2 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:27 oo warm r13 q1_status_502 176.4 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:27 oo warm r13 q8_checkout_tail 38.6 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:28 oo warm r14 q4_top_status 653.7 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:28 oo warm r14 q2_fulltext 25.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:28 oo warm r14 q1_status_502 201.0 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:28 oo warm r14 q8_checkout_tail 41.0 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:29 oo warm r14 q5_top_uris 840.3 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:29 oo warm r14 q3_hour_count 12.0 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:30 oo warm r14 q6_regex 990.2 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:30 oo warm r14 q7_request_id 79.7 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:30 oo warm r15 q7_request_id 63.1 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:30 oo warm r15 q2_fulltext 26.6 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:31 oo warm r15 q1_status_502 192.0 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:31 oo warm r15 q5_top_uris 844.6 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:32 oo warm r15 q6_regex 939.9 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:33 oo warm r15 q4_top_status 649.3 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:33 oo warm r15 q8_checkout_tail 47.9 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:33 oo warm r15 q3_hour_count 10.8 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:33 oo warm r16 q7_request_id 60.3 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:33 oo warm r16 q8_checkout_tail 41.5 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:34 oo warm r16 q4_top_status 666.2 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:34 oo warm r16 q2_fulltext 21.9 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:34 oo warm r16 q1_status_502 209.6 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:34 oo warm r16 q3_hour_count 22.6 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:35 oo warm r16 q5_top_uris 834.9 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:36 oo warm r16 q6_regex 1019.9 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:36 oo warm r17 q1_status_502 181.7 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:37 oo warm r17 q4_top_status 632.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:37 oo warm r17 q3_hour_count 10.4 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:37 oo warm r17 q2_fulltext 23.4 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:38 oo warm r17 q5_top_uris 894.5 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:39 oo warm r17 q6_regex 967.5 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:39 oo warm r17 q8_checkout_tail 40.4 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:39 oo warm r17 q7_request_id 65.4 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:39 oo warm r18 q1_status_502 199.8 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:40 oo warm r18 q5_top_uris 838.5 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:40 oo warm r18 q2_fulltext 21.3 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:40 oo warm r18 q4_top_status 634.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:40 oo warm r18 q7_request_id 61.0 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:41 oo warm r18 q8_checkout_tail 36.9 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:41 oo warm r18 q3_hour_count 11.3 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:41 oo warm r18 q6_regex 922.6 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:42 oo warm r19 q7_request_id 74.8 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:42 oo warm r19 q8_checkout_tail 43.6 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:42 oo warm r19 q5_top_uris 817.1 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:42 oo warm r19 q2_fulltext 20.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:43 oo warm r19 q1_status_502 177.2 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:43 oo warm r19 q3_hour_count 10.9 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:43 oo warm r19 q6_regex 898.6 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:44 oo warm r19 q4_top_status 652.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:45 oo warm r20 q4_top_status 629.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:46 oo warm r20 q5_top_uris 812.0 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:46 oo warm r20 q2_fulltext 20.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:46 oo warm r20 q3_hour_count 10.9 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:47 oo warm r20 q6_regex 974.8 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:47 oo warm r20 q1_status_502 191.8 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:47 oo warm r20 q7_request_id 62.6 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:47 oo warm r20 q8_checkout_tail 39.4 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:47 oo warm r21 q3_hour_count 10.0 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:48 oo warm r21 q5_top_uris 797.3 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:49 oo warm r21 q6_regex 934.9 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:49 oo warm r21 q7_request_id 62.8 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:49 oo warm r21 q8_checkout_tail 41.9 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:49 oo warm r21 q2_fulltext 21.4 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:49 oo warm r21 q1_status_502 193.4 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:50 oo warm r21 q4_top_status 614.5 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:50 oo warm r22 q5_top_uris 810.3 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:50 oo warm r22 q8_checkout_tail 38.3 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:51 oo warm r22 q6_regex 945.2 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:51 oo warm r22 q2_fulltext 26.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:52 oo warm r22 q1_status_502 191.8 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:52 oo warm r22 q3_hour_count 12.0 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:52 oo warm r22 q4_top_status 654.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:52 oo warm r22 q7_request_id 54.9 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:52 oo warm r23 q7_request_id 65.4 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:53 oo warm r23 q5_top_uris 861.8 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:54 oo warm r23 q6_regex 955.3 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:54 oo warm r23 q3_hour_count 12.6 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:54 oo warm r23 q2_fulltext 24.6 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:55 oo warm r23 q4_top_status 652.9 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:55 oo warm r23 q1_status_502 220.3 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:55 oo warm r23 q8_checkout_tail 48.9 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:55 oo warm r24 q7_request_id 80.4 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:55 oo warm r24 q8_checkout_tail 45.2 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:55 oo warm r24 q3_hour_count 11.8 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:56 oo warm r24 q5_top_uris 854.0 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:57 oo warm r24 q4_top_status 637.6 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:58 oo warm r24 q6_regex 955.8 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:58 oo warm r24 q1_status_502 202.5 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:58 oo warm r24 q2_fulltext 24.8 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:59 oo warm r25 q5_top_uris 857.6 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:59 oo warm r25 q2_fulltext 22.0 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:59 oo warm r25 q4_top_status 638.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:28:59 oo warm r25 q8_checkout_tail 37.3 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:01 oo warm r25 q6_regex 1066.3 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:01 oo warm r25 q3_hour_count 15.4 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:01 oo warm r25 q7_request_id 88.7 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:01 oo warm r25 q1_status_502 203.5 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:02 oo warm r26 q6_regex 1107.5 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:02 oo warm r26 q7_request_id 103.2 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:02 oo warm r26 q3_hour_count 15.2 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:02 oo warm r26 q2_fulltext 43.9 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:03 oo warm r26 q4_top_status 728.1 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:03 oo warm r26 q1_status_502 196.6 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:04 oo warm r26 q5_top_uris 872.0 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:04 oo warm r26 q8_checkout_tail 39.7 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:05 oo warm r27 q6_regex 951.0 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:05 oo warm r27 q3_hour_count 11.4 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:05 oo warm r27 q1_status_502 195.3 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:06 oo warm r27 q4_top_status 671.8 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:06 oo warm r27 q7_request_id 77.9 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:06 oo warm r27 q2_fulltext 23.9 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:07 oo warm r27 q5_top_uris 853.7 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:07 oo warm r27 q8_checkout_tail 38.1 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:07 oo warm r28 q8_checkout_tail 43.2 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:08 oo warm r28 q5_top_uris 825.0 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:08 oo warm r28 q7_request_id 65.5 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:08 oo warm r28 q3_hour_count 13.7 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:08 oo warm r28 q4_top_status 714.4 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:09 oo warm r28 q6_regex 952.8 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:10 oo warm r28 q1_status_502 207.1 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:10 oo warm r28 q2_fulltext 24.1 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:10 oo warm r29 q2_fulltext 22.9 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:10 oo warm r29 q8_checkout_tail 40.5 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:10 oo warm r29 q1_status_502 216.8 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:11 oo warm r29 q4_top_status 659.9 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:11 oo warm r29 q7_request_id 65.0 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:12 oo warm r29 q6_regex 988.7 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:12 oo warm r29 q3_hour_count 13.2 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/19 01:29:12 oo warm r29 q5_top_uris 824.5 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0

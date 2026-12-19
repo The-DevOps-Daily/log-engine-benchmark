@@ -1,0 +1,80 @@
+2026/12/18 23:24:36 es cold r0 q7_request_id 484.3 ms ok=true docs=1
+2026/12/18 23:25:34 es cold r0 q4_top_status 2617.2 ms ok=true top=200:19892746
+2026/12/18 23:26:32 es cold r0 q8_checkout_tail 731.1 ms ok=true docs=100
+2026/12/18 23:27:27 es cold r0 q5_top_uris 1166.2 ms ok=true top=/:5458548
+2026/12/18 23:28:21 es cold r0 q1_status_502 355.5 ms ok=true got=127954 want=127954
+2026/12/18 23:29:15 es cold r0 q6_regex 657.2 ms ok=true got=1275116 want=1275116
+2026/12/18 23:30:13 es cold r0 q2_fulltext 550.9 ms ok=true got=224914 want=224914
+2026/12/18 23:31:16 es cold r0 q3_hour_count 520.6 ms ok=true got=1991462 want=1991462
+2026/12/18 23:32:17 es cold r1 q1_status_502 461.4 ms ok=true got=127954 want=127954
+2026/12/18 23:33:13 es cold r1 q4_top_status 2052.1 ms ok=true top=200:19892746
+2026/12/18 23:34:09 es cold r1 q6_regex 592.8 ms ok=true got=1275116 want=1275116
+2026/12/18 23:35:04 es cold r1 q5_top_uris 1420.7 ms ok=true top=/:5458548
+2026/12/18 23:36:00 es cold r1 q8_checkout_tail 685.9 ms ok=true docs=100
+2026/12/18 23:36:56 es cold r1 q3_hour_count 412.7 ms ok=true got=1991462 want=1991462
+2026/12/18 23:37:51 es cold r1 q7_request_id 658.1 ms ok=true docs=1
+2026/12/18 23:38:47 es cold r1 q2_fulltext 412.0 ms ok=true got=224914 want=224914
+2026/12/18 23:39:45 es cold r2 q3_hour_count 468.8 ms ok=true got=1991462 want=1991462
+2026/12/18 23:40:46 es cold r2 q7_request_id 606.5 ms ok=true docs=1
+2026/12/18 23:41:41 es cold r2 q5_top_uris 983.4 ms ok=true top=/:5458548
+2026/12/18 23:42:34 es cold r2 q6_regex 512.4 ms ok=true got=1275116 want=1275116
+2026/12/18 23:43:24 es cold r2 q4_top_status 1818.6 ms ok=true top=200:19892746
+2026/12/18 23:44:14 es cold r2 q1_status_502 447.8 ms ok=true got=127954 want=127954
+2026/12/18 23:45:03 es cold r2 q8_checkout_tail 898.4 ms ok=true docs=100
+2026/12/18 23:45:59 es cold r2 q2_fulltext 515.7 ms ok=true got=224914 want=224914
+2026/12/18 23:46:53 es cold r3 q3_hour_count 462.8 ms ok=true got=1991462 want=1991462
+2026/12/18 23:47:46 es cold r3 q1_status_502 360.4 ms ok=true got=127954 want=127954
+2026/12/18 23:48:37 es cold r3 q8_checkout_tail 605.1 ms ok=true docs=100
+2026/12/18 23:49:28 es cold r3 q7_request_id 789.5 ms ok=true docs=1
+2026/12/18 23:50:28 es cold r3 q2_fulltext 374.8 ms ok=true got=224914 want=224914
+2026/12/18 23:51:23 es cold r3 q6_regex 640.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:52:21 es cold r3 q4_top_status 1731.0 ms ok=true top=200:19892746
+2026/12/18 23:53:15 es cold r3 q5_top_uris 1008.5 ms ok=true top=/:5458548
+2026/12/18 23:54:03 es cold r4 q3_hour_count 441.1 ms ok=true got=1991462 want=1991462
+2026/12/18 23:54:54 es cold r4 q7_request_id 584.5 ms ok=true docs=1
+2026/12/18 23:55:51 es cold r4 q6_regex 713.1 ms ok=true got=1275116 want=1275116
+2026/12/18 23:56:49 es cold r4 q8_checkout_tail 617.6 ms ok=true docs=100
+2026/12/18 23:57:45 es cold r4 q5_top_uris 1285.3 ms ok=true top=/:5458548
+2026/12/18 23:58:46 es cold r4 q2_fulltext 587.3 ms ok=true got=224914 want=224914
+2026/12/18 23:59:42 es cold r4 q1_status_502 409.5 ms ok=true got=127954 want=127954
+2026/12/19 00:01:03 es cold r4 q4_top_status 2417.3 ms ok=true top=200:19892746
+2026/12/19 00:02:00 es cold r5 q8_checkout_tail 671.6 ms ok=true docs=100
+2026/12/19 00:02:53 es cold r5 q2_fulltext 428.5 ms ok=true got=224914 want=224914
+2026/12/19 00:03:50 es cold r5 q7_request_id 640.2 ms ok=true docs=1
+2026/12/19 00:04:47 es cold r5 q5_top_uris 1106.3 ms ok=true top=/:5458548
+2026/12/19 00:05:47 es cold r5 q1_status_502 387.2 ms ok=true got=127954 want=127954
+2026/12/19 00:06:45 es cold r5 q4_top_status 1964.3 ms ok=true top=200:19892746
+2026/12/19 00:07:40 es cold r5 q6_regex 573.5 ms ok=true got=1275116 want=1275116
+2026/12/19 00:08:32 es cold r5 q3_hour_count 454.4 ms ok=true got=1991462 want=1991462
+2026/12/19 00:09:28 es cold r6 q1_status_502 485.9 ms ok=true got=127954 want=127954
+2026/12/19 00:10:22 es cold r6 q8_checkout_tail 806.4 ms ok=true docs=100
+2026/12/19 00:11:16 es cold r6 q5_top_uris 1093.0 ms ok=true top=/:5458548
+2026/12/19 00:12:10 es cold r6 q7_request_id 547.6 ms ok=true docs=1
+2026/12/19 00:13:00 es cold r6 q3_hour_count 561.8 ms ok=true got=1991462 want=1991462
+2026/12/19 00:13:53 es cold r6 q6_regex 605.0 ms ok=true got=1275116 want=1275116
+2026/12/19 00:14:48 es cold r6 q2_fulltext 384.8 ms ok=true got=224914 want=224914
+2026/12/19 00:15:47 es cold r6 q4_top_status 2179.6 ms ok=true top=200:19892746
+2026/12/19 00:16:44 es cold r7 q6_regex 591.4 ms ok=true got=1275116 want=1275116
+2026/12/19 00:17:38 es cold r7 q4_top_status 2082.5 ms ok=true top=200:19892746
+2026/12/19 00:18:38 es cold r7 q1_status_502 368.2 ms ok=true got=127954 want=127954
+2026/12/19 00:19:32 es cold r7 q3_hour_count 493.5 ms ok=true got=1991462 want=1991462
+2026/12/19 00:20:29 es cold r7 q2_fulltext 405.3 ms ok=true got=224914 want=224914
+2026/12/19 00:21:29 es cold r7 q8_checkout_tail 690.4 ms ok=true docs=100
+2026/12/19 00:22:27 es cold r7 q7_request_id 573.0 ms ok=true docs=1
+2026/12/19 00:23:22 es cold r7 q5_top_uris 1154.0 ms ok=true top=/:5458548
+2026/12/19 00:24:18 es cold r8 q1_status_502 414.9 ms ok=true got=127954 want=127954
+2026/12/19 00:25:15 es cold r8 q5_top_uris 1109.1 ms ok=true top=/:5458548
+2026/12/19 00:26:16 es cold r8 q8_checkout_tail 752.4 ms ok=true docs=100
+2026/12/19 00:27:11 es cold r8 q2_fulltext 405.6 ms ok=true got=224914 want=224914
+2026/12/19 00:28:06 es cold r8 q7_request_id 523.8 ms ok=true docs=1
+2026/12/19 00:29:00 es cold r8 q4_top_status 2225.1 ms ok=true top=200:19892746
+2026/12/19 00:29:55 es cold r8 q3_hour_count 435.9 ms ok=true got=1991462 want=1991462
+2026/12/19 00:30:59 es cold r8 q6_regex 784.8 ms ok=true got=1275116 want=1275116
+2026/12/19 00:31:59 es cold r9 q7_request_id 553.2 ms ok=true docs=1
+2026/12/19 00:32:53 es cold r9 q6_regex 669.8 ms ok=true got=1275116 want=1275116
+2026/12/19 00:33:49 es cold r9 q3_hour_count 417.3 ms ok=true got=1991462 want=1991462
+2026/12/19 00:34:43 es cold r9 q8_checkout_tail 701.2 ms ok=true docs=100
+2026/12/19 00:35:44 es cold r9 q1_status_502 362.9 ms ok=true got=127954 want=127954
+2026/12/19 00:36:40 es cold r9 q5_top_uris 1088.5 ms ok=true top=/:5458548
+2026/12/19 00:37:38 es cold r9 q4_top_status 2050.4 ms ok=true top=200:19892746
+2026/12/19 00:38:31 es cold r9 q2_fulltext 600.8 ms ok=true got=224914 want=224914

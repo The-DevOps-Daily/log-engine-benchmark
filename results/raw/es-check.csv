@@ -1,0 +1,10 @@
+# engine=es phase=warm dataset_sha256=21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953 code_stamp=0b6b44f839cca9f8 started=2026-12-18T23:17:45Z
+engine,phase,round,query,ms,engine_ms,ok,http,reset_ms,detail
+es,warm,0,q8_checkout_tail,838.04,689.00,true,200,NaN,docs=100
+es,warm,0,q2_fulltext,121.11,97.00,true,200,NaN,got=224914 want=224914
+es,warm,0,q1_status_502,96.82,47.00,true,200,NaN,got=127954 want=127954
+es,warm,0,q3_hour_count,66.39,61.00,true,200,NaN,got=1991462 want=1991462
+es,warm,0,q6_regex,329.93,322.00,true,200,NaN,got=1275116 want=1275116
+es,warm,0,q7_request_id,79.93,70.00,true,200,NaN,docs=1
+es,warm,0,q5_top_uris,615.86,591.00,true,200,NaN,top=/:5458548
+es,warm,0,q4_top_status,1986.10,1980.00,true,200,NaN,top=200:19892746

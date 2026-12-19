@@ -1,0 +1,11 @@
+# du -sb /data/oo and children after settle
+4616324524	/data/oo
+0	/data/oo/cache
+7040576	/data/oo/db
+59440853	/data/oo/mmdb
+3509640040	/data/oo/stream
+0	/data/oo/tmp
+1040203055	/data/oo/wal
+{"version":null,"commit_hash":"511456cd4a3169fc131b18ff3d8f59206df0ec5a","build_date":null}
+{"stats":{"created_at":1797465600003000,"doc_time_min":1797465600003000,"doc_time_max":1797546954765000,"doc_num":28840000,"file_num":25,"storage_size":10929.942304611206,"compressed_size":919.9958086013794,"index_size":1045.1169958114624,"mindex_size":0.0},"settings":{"partition_keys":{},"full_text_search_keys":[],"index_fields":[],"bloom_filter_fields":[],"distinct_value_fields":[],"data_retention":0,"max_query_range":0,"store_original_data":false,"approx_partition":false,"index_updated_at":0,"extended_retention_days":[],"index_original_data":false,"index_all_values":false,"enable_distinct_fields":true,"enable_log_patterns_extraction":false,"is_llm_stream":false,"storage_type":"normal"}}
+public.ecr.aws/zinclabs/openobserve:v1.2.0 sha256:896361d533cac56ef346d940b1ddd6664e04d5f9606bd80b4a2e28069a33020e

@@ -1,0 +1,258 @@
+# engine=loki phase=warm dataset_sha256=21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953 code_stamp=0b6b44f839cca9f8 started=2026-12-18T23:33:00Z
+engine,phase,round,query,ms,engine_ms,ok,http,reset_ms,detail
+loki,warmup,0,q2_fulltext,19537.74,19526.38,true,200,NaN,got=224914 want=224914
+loki,warmup,0,q7_request_id,17683.20,17681.52,true,200,NaN,docs=1
+loki,warmup,0,q4_top_status,36277.09,36274.77,true,200,NaN,top=200:19892746
+loki,warmup,0,q8_checkout_tail,31.62,28.15,true,200,NaN,docs=100
+loki,warmup,0,q5_top_uris,36706.04,36703.55,true,200,NaN,top=/:5458548
+loki,warmup,0,q3_hour_count,2078.74,2076.11,true,200,NaN,got=1991462 want=1991462
+loki,warmup,0,q6_regex,20603.36,20599.66,true,200,NaN,got=1275116 want=1275116
+loki,warmup,0,q1_status_502,19194.93,19192.65,true,200,NaN,got=127954 want=127954
+loki,warmup,1,q7_request_id,17082.35,17080.72,true,200,NaN,docs=1
+loki,warmup,1,q6_regex,19268.90,19266.47,true,200,NaN,got=1275116 want=1275116
+loki,warmup,1,q2_fulltext,20985.77,20982.06,true,200,NaN,got=224914 want=224914
+loki,warmup,1,q1_status_502,18615.36,18612.46,true,200,NaN,got=127954 want=127954
+loki,warmup,1,q8_checkout_tail,35.97,31.92,true,200,NaN,docs=100
+loki,warmup,1,q5_top_uris,43780.32,43775.56,true,200,NaN,top=/:5458548
+loki,warmup,1,q3_hour_count,2057.95,2055.02,true,200,NaN,got=1991462 want=1991462
+loki,warmup,1,q4_top_status,38685.11,38682.70,true,200,NaN,top=200:19892746
+loki,warm,0,q6_regex,20767.89,20764.98,true,200,NaN,got=1275116 want=1275116
+loki,warm,0,q1_status_502,19672.76,19670.45,true,200,NaN,got=127954 want=127954
+loki,warm,0,q2_fulltext,20064.22,20061.78,true,200,NaN,got=224914 want=224914
+loki,warm,0,q4_top_status,36452.60,36449.69,true,200,NaN,top=200:19892746
+loki,warm,0,q8_checkout_tail,35.30,31.23,true,200,NaN,docs=100
+loki,warm,0,q5_top_uris,41652.10,41645.35,true,200,NaN,top=/:5458548
+loki,warm,0,q7_request_id,17862.88,17859.40,true,200,NaN,docs=1
+loki,warm,0,q3_hour_count,1876.56,1874.32,true,200,NaN,got=1991462 want=1991462
+loki,warm,1,q3_hour_count,1834.50,1831.87,true,200,NaN,got=1991462 want=1991462
+loki,warm,1,q7_request_id,17936.50,17934.17,true,200,NaN,docs=1
+loki,warm,1,q2_fulltext,19440.79,19438.11,true,200,NaN,got=224914 want=224914
+loki,warm,1,q5_top_uris,38137.08,38134.18,true,200,NaN,top=/:5458548
+loki,warm,1,q6_regex,19887.83,19885.02,true,200,NaN,got=1275116 want=1275116
+loki,warm,1,q4_top_status,35725.48,35722.87,true,200,NaN,top=200:19892746
+loki,warm,1,q8_checkout_tail,37.85,29.30,true,200,NaN,docs=100
+loki,warm,1,q1_status_502,19871.26,19867.90,true,200,NaN,got=127954 want=127954
+loki,warm,2,q3_hour_count,1992.00,1989.64,true,200,NaN,got=1991462 want=1991462
+loki,warm,2,q5_top_uris,37080.05,37077.03,true,200,NaN,top=/:5458548
+loki,warm,2,q6_regex,19775.83,19772.68,true,200,NaN,got=1275116 want=1275116
+loki,warm,2,q4_top_status,41851.40,41845.51,true,200,NaN,top=200:19892746
+loki,warm,2,q7_request_id,20939.32,20933.22,true,200,NaN,docs=1
+loki,warm,2,q8_checkout_tail,35.30,29.78,true,200,NaN,docs=100
+loki,warm,2,q1_status_502,18952.69,18950.05,true,200,NaN,got=127954 want=127954
+loki,warm,2,q2_fulltext,20013.79,20007.46,true,200,NaN,got=224914 want=224914
+loki,warm,3,q1_status_502,18714.44,18710.09,true,200,NaN,got=127954 want=127954
+loki,warm,3,q3_hour_count,3511.53,3509.27,true,200,NaN,got=1991462 want=1991462
+loki,warm,3,q8_checkout_tail,33.17,29.19,true,200,NaN,docs=100
+loki,warm,3,q7_request_id,17813.47,17811.69,true,200,NaN,docs=1
+loki,warm,3,q6_regex,19190.81,19187.76,true,200,NaN,got=1275116 want=1275116
+loki,warm,3,q4_top_status,35227.06,35224.06,true,200,NaN,top=200:19892746
+loki,warm,3,q5_top_uris,38979.61,38976.96,true,200,NaN,top=/:5458548
+loki,warm,3,q2_fulltext,19478.15,19474.77,true,200,NaN,got=224914 want=224914
+loki,warm,4,q8_checkout_tail,34.33,30.75,true,200,NaN,docs=100
+loki,warm,4,q1_status_502,19404.36,19401.62,true,200,NaN,got=127954 want=127954
+loki,warm,4,q4_top_status,36384.83,36382.11,true,200,NaN,top=200:19892746
+loki,warm,4,q7_request_id,17324.87,17322.77,true,200,NaN,docs=1
+loki,warm,4,q3_hour_count,3908.24,3905.91,true,200,NaN,got=1991462 want=1991462
+loki,warm,4,q2_fulltext,23254.85,23249.97,true,200,NaN,got=224914 want=224914
+loki,warm,4,q5_top_uris,41008.06,41001.96,true,200,NaN,top=/:5458548
+loki,warm,4,q6_regex,19001.39,18997.30,true,200,NaN,got=1275116 want=1275116
+loki,warm,5,q6_regex,19029.28,19026.49,true,200,NaN,got=1275116 want=1275116
+loki,warm,5,q1_status_502,18002.60,17997.74,true,200,NaN,got=127954 want=127954
+loki,warm,5,q7_request_id,18358.58,18356.46,true,200,NaN,docs=1
+loki,warm,5,q2_fulltext,20016.91,20014.09,true,200,NaN,got=224914 want=224914
+loki,warm,5,q8_checkout_tail,35.61,31.43,true,200,NaN,docs=100
+loki,warm,5,q3_hour_count,3722.44,3716.41,true,200,NaN,got=1991462 want=1991462
+loki,warm,5,q4_top_status,37038.44,37035.77,true,200,NaN,top=200:19892746
+loki,warm,5,q5_top_uris,36147.21,36144.44,true,200,NaN,top=/:5458548
+loki,warm,6,q6_regex,18256.15,18252.45,true,200,NaN,got=1275116 want=1275116
+loki,warm,6,q7_request_id,17870.42,17868.25,true,200,NaN,docs=1
+loki,warm,6,q1_status_502,18129.81,18127.59,true,200,NaN,got=127954 want=127954
+loki,warm,6,q2_fulltext,20207.38,20203.80,true,200,NaN,got=224914 want=224914
+loki,warm,6,q4_top_status,38649.77,38645.45,true,200,NaN,top=200:19892746
+loki,warm,6,q3_hour_count,5137.09,5131.79,true,200,NaN,got=1991462 want=1991462
+loki,warm,6,q5_top_uris,38542.66,38539.57,true,200,NaN,top=/:5458548
+loki,warm,6,q8_checkout_tail,33.69,29.48,true,200,NaN,docs=100
+loki,warm,7,q1_status_502,17764.82,17761.90,true,200,NaN,got=127954 want=127954
+loki,warm,7,q6_regex,18988.58,18985.15,true,200,NaN,got=1275116 want=1275116
+loki,warm,7,q2_fulltext,19898.86,19895.91,true,200,NaN,got=224914 want=224914
+loki,warm,7,q3_hour_count,3890.28,3887.40,true,200,NaN,got=1991462 want=1991462
+loki,warm,7,q5_top_uris,36183.77,36180.77,true,200,NaN,top=/:5458548
+loki,warm,7,q8_checkout_tail,34.80,29.61,true,200,NaN,docs=100
+loki,warm,7,q7_request_id,18562.81,18560.66,true,200,NaN,docs=1
+loki,warm,7,q4_top_status,34763.60,34759.76,true,200,NaN,top=200:19892746
+loki,warm,8,q4_top_status,36483.68,36480.80,true,200,NaN,top=200:19892746
+loki,warm,8,q5_top_uris,44597.45,44577.68,true,200,NaN,top=/:5458548
+loki,warm,8,q6_regex,24423.42,24415.52,true,200,NaN,got=1275116 want=1275116
+loki,warm,8,q8_checkout_tail,40.55,35.94,true,200,NaN,docs=100
+loki,warm,8,q7_request_id,20254.16,20248.19,true,200,NaN,docs=1
+loki,warm,8,q3_hour_count,4785.56,4781.90,true,200,NaN,got=1991462 want=1991462
+loki,warm,8,q2_fulltext,22048.07,22044.20,true,200,NaN,got=224914 want=224914
+loki,warm,8,q1_status_502,19698.53,19695.52,true,200,NaN,got=127954 want=127954
+loki,warm,9,q4_top_status,40544.33,40539.40,true,200,NaN,top=200:19892746
+loki,warm,9,q8_checkout_tail,54.52,49.92,true,200,NaN,docs=100
+loki,warm,9,q1_status_502,19751.19,19748.36,true,200,NaN,got=127954 want=127954
+loki,warm,9,q3_hour_count,7237.59,7234.63,true,200,NaN,got=1991462 want=1991462
+loki,warm,9,q2_fulltext,21781.67,21776.86,true,200,NaN,got=224914 want=224914
+loki,warm,9,q7_request_id,18209.97,18208.01,true,200,NaN,docs=1
+loki,warm,9,q6_regex,18444.95,18442.44,true,200,NaN,got=1275116 want=1275116
+loki,warm,9,q5_top_uris,38946.40,38943.70,true,200,NaN,top=/:5458548
+loki,warm,10,q1_status_502,18640.54,18638.09,true,200,NaN,got=127954 want=127954
+loki,warm,10,q6_regex,22277.11,22274.36,true,200,NaN,got=1275116 want=1275116
+loki,warm,10,q2_fulltext,20894.81,20891.21,true,200,NaN,got=224914 want=224914
+loki,warm,10,q3_hour_count,7858.68,7855.94,true,200,NaN,got=1991462 want=1991462
+loki,warm,10,q5_top_uris,41915.46,41910.90,true,200,NaN,top=/:5458548
+loki,warm,10,q7_request_id,19199.85,19197.07,true,200,NaN,docs=1
+loki,warm,10,q4_top_status,40891.63,40886.99,true,200,NaN,top=200:19892746
+loki,warm,10,q8_checkout_tail,37.95,32.72,true,200,NaN,docs=100
+loki,warm,11,q5_top_uris,40957.58,40950.95,true,200,NaN,top=/:5458548
+loki,warm,11,q8_checkout_tail,42.36,35.70,true,200,NaN,docs=100
+loki,warm,11,q4_top_status,37724.01,37720.73,true,200,NaN,top=200:19892746
+loki,warm,11,q6_regex,20671.57,20668.53,true,200,NaN,got=1275116 want=1275116
+loki,warm,11,q7_request_id,19654.01,19651.69,true,200,NaN,docs=1
+loki,warm,11,q2_fulltext,20785.26,20782.86,true,200,NaN,got=224914 want=224914
+loki,warm,11,q3_hour_count,7081.89,7079.33,true,200,NaN,got=1991462 want=1991462
+loki,warm,11,q1_status_502,22630.69,22627.80,true,200,NaN,got=127954 want=127954
+loki,warm,12,q1_status_502,20577.10,20574.15,true,200,NaN,got=127954 want=127954
+loki,warm,12,q5_top_uris,40673.85,40669.04,true,200,NaN,top=/:5458548
+loki,warm,12,q8_checkout_tail,40.38,32.34,true,200,NaN,docs=100
+loki,warm,12,q6_regex,18752.97,18750.12,true,200,NaN,got=1275116 want=1275116
+loki,warm,12,q4_top_status,37435.56,37433.05,true,200,NaN,top=200:19892746
+loki,warm,12,q7_request_id,18840.40,18838.39,true,200,NaN,docs=1
+loki,warm,12,q3_hour_count,6639.52,6636.93,true,200,NaN,got=1991462 want=1991462
+loki,warm,12,q2_fulltext,20813.58,20810.45,true,200,NaN,got=224914 want=224914
+loki,warm,13,q5_top_uris,39503.17,39492.05,true,200,NaN,top=/:5458548
+loki,warm,13,q4_top_status,41776.54,41771.65,true,200,NaN,top=200:19892746
+loki,warm,13,q3_hour_count,7492.38,7488.70,true,200,NaN,got=1991462 want=1991462
+loki,warm,13,q2_fulltext,21338.75,21336.12,true,200,NaN,got=224914 want=224914
+loki,warm,13,q7_request_id,20923.11,20921.07,true,200,NaN,docs=1
+loki,warm,13,q6_regex,21746.55,21743.42,true,200,NaN,got=1275116 want=1275116
+loki,warm,13,q8_checkout_tail,31.58,28.02,true,200,NaN,docs=100
+loki,warm,13,q1_status_502,19395.42,19393.09,true,200,NaN,got=127954 want=127954
+loki,warm,14,q4_top_status,37242.90,37240.23,true,200,NaN,top=200:19892746
+loki,warm,14,q3_hour_count,7729.51,7726.78,true,200,NaN,got=1991462 want=1991462
+loki,warm,14,q8_checkout_tail,37.54,30.68,true,200,NaN,docs=100
+loki,warm,14,q2_fulltext,20658.43,20655.26,true,200,NaN,got=224914 want=224914
+loki,warm,14,q1_status_502,21557.85,21554.37,true,200,NaN,got=127954 want=127954
+loki,warm,14,q6_regex,20344.81,20341.53,true,200,NaN,got=1275116 want=1275116
+loki,warm,14,q5_top_uris,40719.45,40716.11,true,200,NaN,top=/:5458548
+loki,warm,14,q7_request_id,18206.29,18202.62,true,200,NaN,docs=1
+loki,warm,15,q2_fulltext,20490.34,20487.95,true,200,NaN,got=224914 want=224914
+loki,warm,15,q4_top_status,39919.63,39916.52,true,200,NaN,top=200:19892746
+loki,warm,15,q1_status_502,19221.76,19219.03,true,200,NaN,got=127954 want=127954
+loki,warm,15,q5_top_uris,45227.06,45221.80,true,200,NaN,top=/:5458548
+loki,warm,15,q7_request_id,23659.63,23653.00,true,200,NaN,docs=1
+loki,warm,15,q3_hour_count,7968.14,7965.44,true,200,NaN,got=1991462 want=1991462
+loki,warm,15,q8_checkout_tail,31.70,27.72,true,200,NaN,docs=100
+loki,warm,15,q6_regex,20823.36,20820.65,true,200,NaN,got=1275116 want=1275116
+loki,warm,16,q6_regex,18773.00,18770.55,true,200,NaN,got=1275116 want=1275116
+loki,warm,16,q1_status_502,20804.30,20801.63,true,200,NaN,got=127954 want=127954
+loki,warm,16,q2_fulltext,20220.90,20218.52,true,200,NaN,got=224914 want=224914
+loki,warm,16,q4_top_status,38940.83,38938.30,true,200,NaN,top=200:19892746
+loki,warm,16,q3_hour_count,7327.72,7324.79,true,200,NaN,got=1991462 want=1991462
+loki,warm,16,q7_request_id,18783.32,18781.53,true,200,NaN,docs=1
+loki,warm,16,q8_checkout_tail,28.98,25.33,true,200,NaN,docs=100
+loki,warm,16,q5_top_uris,39575.71,39573.05,true,200,NaN,top=/:5458548
+loki,warm,17,q1_status_502,20155.14,20152.63,true,200,NaN,got=127954 want=127954
+loki,warm,17,q5_top_uris,40887.79,40885.20,true,200,NaN,top=/:5458548
+loki,warm,17,q8_checkout_tail,41.06,36.01,true,200,NaN,docs=100
+loki,warm,17,q3_hour_count,7366.33,7363.52,true,200,NaN,got=1991462 want=1991462
+loki,warm,17,q4_top_status,36654.08,36651.28,true,200,NaN,top=200:19892746
+loki,warm,17,q2_fulltext,20116.54,20113.36,true,200,NaN,got=224914 want=224914
+loki,warm,17,q7_request_id,17446.44,17444.37,true,200,NaN,docs=1
+loki,warm,17,q6_regex,20334.18,20328.03,true,200,NaN,got=1275116 want=1275116
+loki,warm,18,q1_status_502,20627.39,20624.73,true,200,NaN,got=127954 want=127954
+loki,warm,18,q5_top_uris,38006.48,38003.52,true,200,NaN,top=/:5458548
+loki,warm,18,q2_fulltext,22828.72,22826.09,true,200,NaN,got=224914 want=224914
+loki,warm,18,q7_request_id,18494.94,18493.04,true,200,NaN,docs=1
+loki,warm,18,q8_checkout_tail,32.23,28.53,true,200,NaN,docs=100
+loki,warm,18,q4_top_status,38417.75,38415.33,true,200,NaN,top=200:19892746
+loki,warm,18,q6_regex,19212.34,19209.77,true,200,NaN,got=1275116 want=1275116
+loki,warm,18,q3_hour_count,6470.65,6467.98,true,200,NaN,got=1991462 want=1991462
+loki,warm,19,q1_status_502,21441.92,21431.24,true,200,NaN,got=127954 want=127954
+loki,warm,19,q6_regex,21936.61,21924.67,true,200,NaN,got=1275116 want=1275116
+loki,warm,19,q2_fulltext,19596.77,19594.30,true,200,NaN,got=224914 want=224914
+loki,warm,19,q4_top_status,38877.47,38874.60,true,200,NaN,top=200:19892746
+loki,warm,19,q5_top_uris,36879.98,36876.88,true,200,NaN,top=/:5458548
+loki,warm,19,q7_request_id,18803.16,18800.29,true,200,NaN,docs=1
+loki,warm,19,q8_checkout_tail,29.59,26.16,true,200,NaN,docs=100
+loki,warm,19,q3_hour_count,6874.88,6872.54,true,200,NaN,got=1991462 want=1991462
+loki,warm,20,q1_status_502,19076.21,19073.76,true,200,NaN,got=127954 want=127954
+loki,warm,20,q6_regex,21806.96,21802.70,true,200,NaN,got=1275116 want=1275116
+loki,warm,20,q4_top_status,37628.32,37625.45,true,200,NaN,top=200:19892746
+loki,warm,20,q2_fulltext,20512.20,20509.30,true,200,NaN,got=224914 want=224914
+loki,warm,20,q5_top_uris,37101.21,37098.11,true,200,NaN,top=/:5458548
+loki,warm,20,q7_request_id,18754.88,18752.58,true,200,NaN,docs=1
+loki,warm,20,q3_hour_count,8143.91,8141.05,true,200,NaN,got=1991462 want=1991462
+loki,warm,20,q8_checkout_tail,31.72,28.12,true,200,NaN,docs=100
+loki,warm,21,q1_status_502,22302.76,22300.28,true,200,NaN,got=127954 want=127954
+loki,warm,21,q4_top_status,41354.52,41348.25,true,200,NaN,top=200:19892746
+loki,warm,21,q2_fulltext,22042.20,22037.80,true,200,NaN,got=224914 want=224914
+loki,warm,21,q8_checkout_tail,30.56,26.42,true,200,NaN,docs=100
+loki,warm,21,q3_hour_count,7911.87,7908.91,true,200,NaN,got=1991462 want=1991462
+loki,warm,21,q6_regex,23097.78,23093.56,true,200,NaN,got=1275116 want=1275116
+loki,warm,21,q5_top_uris,42837.40,42831.75,true,200,NaN,top=/:5458548
+loki,warm,21,q7_request_id,22461.86,22457.90,true,200,NaN,docs=1
+loki,warm,22,q2_fulltext,22014.61,22011.66,true,200,NaN,got=224914 want=224914
+loki,warm,22,q3_hour_count,8033.81,8031.30,true,200,NaN,got=1991462 want=1991462
+loki,warm,22,q8_checkout_tail,37.42,33.58,true,200,NaN,docs=100
+loki,warm,22,q5_top_uris,46114.10,46110.89,true,200,NaN,top=/:5458548
+loki,warm,22,q1_status_502,21208.60,21205.95,true,200,NaN,got=127954 want=127954
+loki,warm,22,q4_top_status,48669.82,48666.22,true,200,NaN,top=200:19892746
+loki,warm,22,q6_regex,22098.97,22095.61,true,200,NaN,got=1275116 want=1275116
+loki,warm,22,q7_request_id,20133.38,20131.56,true,200,NaN,docs=1
+loki,warm,23,q4_top_status,41123.13,41117.81,true,200,NaN,top=200:19892746
+loki,warm,23,q8_checkout_tail,48.24,39.54,true,200,NaN,docs=100
+loki,warm,23,q2_fulltext,22065.17,22062.14,true,200,NaN,got=224914 want=224914
+loki,warm,23,q3_hour_count,7906.66,7904.12,true,200,NaN,got=1991462 want=1991462
+loki,warm,23,q1_status_502,20901.25,20898.39,true,200,NaN,got=127954 want=127954
+loki,warm,23,q6_regex,21808.08,21804.54,true,200,NaN,got=1275116 want=1275116
+loki,warm,23,q7_request_id,18495.40,18493.35,true,200,NaN,docs=1
+loki,warm,23,q5_top_uris,41568.92,41563.84,true,200,NaN,top=/:5458548
+loki,warm,24,q8_checkout_tail,37.20,31.93,true,200,NaN,docs=100
+loki,warm,24,q4_top_status,39007.47,39004.01,true,200,NaN,top=200:19892746
+loki,warm,24,q7_request_id,22883.54,22880.31,true,200,NaN,docs=1
+loki,warm,24,q1_status_502,22974.47,22971.07,true,200,NaN,got=127954 want=127954
+loki,warm,24,q3_hour_count,8302.91,8299.95,true,200,NaN,got=1991462 want=1991462
+loki,warm,24,q5_top_uris,44333.33,44327.72,true,200,NaN,top=/:5458548
+loki,warm,24,q6_regex,23215.23,23210.05,true,200,NaN,got=1275116 want=1275116
+loki,warm,24,q2_fulltext,23143.28,23136.63,true,200,NaN,got=224914 want=224914
+loki,warm,25,q1_status_502,20336.09,20333.40,true,200,NaN,got=127954 want=127954
+loki,warm,25,q5_top_uris,45790.00,45784.78,true,200,NaN,top=/:5458548
+loki,warm,25,q7_request_id,21496.24,21493.13,true,200,NaN,docs=1
+loki,warm,25,q4_top_status,46044.33,46041.69,true,200,NaN,top=200:19892746
+loki,warm,25,q2_fulltext,22415.09,22412.81,true,200,NaN,got=224914 want=224914
+loki,warm,25,q3_hour_count,10523.00,10518.39,true,200,NaN,got=1991462 want=1991462
+loki,warm,25,q8_checkout_tail,53.55,46.03,true,200,NaN,docs=100
+loki,warm,25,q6_regex,24396.45,24393.64,true,200,NaN,got=1275116 want=1275116
+loki,warm,26,q3_hour_count,8334.97,8332.01,true,200,NaN,got=1991462 want=1991462
+loki,warm,26,q4_top_status,45335.68,45330.63,true,200,NaN,top=200:19892746
+loki,warm,26,q6_regex,21077.35,21073.47,true,200,NaN,got=1275116 want=1275116
+loki,warm,26,q2_fulltext,24294.14,24290.94,true,200,NaN,got=224914 want=224914
+loki,warm,26,q1_status_502,20838.54,20835.97,true,200,NaN,got=127954 want=127954
+loki,warm,26,q5_top_uris,44477.09,44470.81,true,200,NaN,top=/:5458548
+loki,warm,26,q7_request_id,20177.06,20173.49,true,200,NaN,docs=1
+loki,warm,26,q8_checkout_tail,33.39,30.10,true,200,NaN,docs=100
+loki,warm,27,q4_top_status,43443.99,43439.12,true,200,NaN,top=200:19892746
+loki,warm,27,q2_fulltext,20496.13,20490.95,true,200,NaN,got=224914 want=224914
+loki,warm,27,q7_request_id,19635.89,19630.60,true,200,NaN,docs=1
+loki,warm,27,q6_regex,26025.87,26018.47,true,200,NaN,got=1275116 want=1275116
+loki,warm,27,q5_top_uris,48456.85,48452.52,true,200,NaN,top=/:5458548
+loki,warm,27,q1_status_502,21953.54,21950.21,true,200,NaN,got=127954 want=127954
+loki,warm,27,q3_hour_count,7727.98,7725.22,true,200,NaN,got=1991462 want=1991462
+loki,warm,27,q8_checkout_tail,32.62,28.55,true,200,NaN,docs=100
+loki,warm,28,q4_top_status,46123.15,46120.38,true,200,NaN,top=200:19892746
+loki,warm,28,q6_regex,25245.56,25240.49,true,200,NaN,got=1275116 want=1275116
+loki,warm,28,q2_fulltext,23234.67,23229.44,true,200,NaN,got=224914 want=224914
+loki,warm,28,q7_request_id,19728.42,19726.08,true,200,NaN,docs=1
+loki,warm,28,q1_status_502,20087.74,20085.02,true,200,NaN,got=127954 want=127954
+loki,warm,28,q8_checkout_tail,38.84,33.44,true,200,NaN,docs=100
+loki,warm,28,q5_top_uris,40821.23,40818.48,true,200,NaN,top=/:5458548
+loki,warm,28,q3_hour_count,7020.93,7018.49,true,200,NaN,got=1991462 want=1991462
+loki,warm,29,q7_request_id,22039.61,22032.87,true,200,NaN,docs=1
+loki,warm,29,q2_fulltext,23002.61,22986.89,true,200,NaN,got=224914 want=224914
+loki,warm,29,q3_hour_count,8304.93,8301.08,true,200,NaN,got=1991462 want=1991462
+loki,warm,29,q8_checkout_tail,74.96,66.97,true,200,NaN,docs=100
+loki,warm,29,q6_regex,21585.58,21581.71,true,200,NaN,got=1275116 want=1275116
+loki,warm,29,q1_status_502,21849.62,21846.20,true,200,NaN,got=127954 want=127954
+loki,warm,29,q5_top_uris,44374.18,44366.09,true,200,NaN,top=/:5458548
+loki,warm,29,q4_top_status,41954.15,41944.01,true,200,NaN,top=200:19892746

@@ -1,0 +1,33 @@
+2026/12/18 23:03:32 3930000 lines, 392973 lines/s, retries 0
+2026/12/18 23:03:42 7510000 lines, 375484 lines/s, retries 0
+2026/12/18 23:03:52 11270000 lines, 375664 lines/s, retries 0
+2026/12/18 23:04:02 13580000 lines, 339484 lines/s, retries 0
+2026/12/18 23:04:12 15430000 lines, 308595 lines/s, retries 0
+2026/12/18 23:04:22 17380000 lines, 289666 lines/s, retries 0
+2026/12/18 23:04:32 19240000 lines, 274853 lines/s, retries 0
+2026/12/18 23:04:42 21200000 lines, 264999 lines/s, retries 0
+2026/12/18 23:04:52 23160000 lines, 257330 lines/s, retries 0
+2026/12/18 23:05:02 24980000 lines, 249749 lines/s, retries 0
+2026/12/18 23:05:12 26450000 lines, 240454 lines/s, retries 0
+2026/12/18 23:05:22 27700000 lines, 230832 lines/s, retries 0
+2026/12/18 23:05:32 29090000 lines, 223769 lines/s, retries 0
+{
+  "batch_lines": 10000,
+  "batch_ms_max": 2967.113,
+  "batch_ms_p50": 323.314,
+  "batch_ms_p95": 696.653,
+  "batches": 3000,
+  "code_stamp": "0b6b44f839cca9f8",
+  "dataset_sha256": "21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953",
+  "engine": "oo",
+  "failed_docs": 0,
+  "finished_unix": 1797635139,
+  "lines": 30000000,
+  "lines_per_sec": 219306.59208627505,
+  "raw_bytes": 12254127416,
+  "raw_mb_per_sec": 89.58036408646504,
+  "retries": 0,
+  "seconds": 136.794793602,
+  "started_unix": 1797635002,
+  "workers": 8
+}

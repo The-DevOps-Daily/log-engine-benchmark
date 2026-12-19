@@ -1,0 +1,63 @@
+# Base: cmd/loki/loki-docker-config.yaml from Loki v3.7.11 (single binary,
+# filesystem storage, TSDB v13). Changes are marked "bench:".
+auth_enabled: false
+
+server:
+  http_listen_port: 3100
+  grpc_listen_port: 9096
+  # bench: the 30 s default cuts off slow full-scan queries
+  http_server_read_timeout: 10m
+  http_server_write_timeout: 10m
+  # bench: a 10,000-line push (~4 MB) is over the 4 MB gRPC default between
+  # the distributor and the ingester inside the single binary
+  grpc_server_max_recv_msg_size: 104857600
+  grpc_server_max_send_msg_size: 104857600
+
+ingester_client:
+  grpc_client_config:
+    max_send_msg_size: 104857600
+    max_recv_msg_size: 104857600
+
+common:
+  instance_addr: 127.0.0.1
+  path_prefix: /loki
+  storage:
+    filesystem:
+      chunks_directory: /loki/chunks
+      rules_directory: /loki/rules
+  replication_factor: 1
+  ring:
+    kvstore:
+      store: inmemory
+
+schema_config:
+  configs:
+    - from: 2020-10-24
+      store: tsdb
+      object_store: filesystem
+      schema: v13
+      index:
+        prefix: index_
+        period: 24h
+
+limits_config:
+  # bench: the dataset is a fixed day in the past
+  reject_old_samples: false
+  # bench: defaults (4 MB/s per tenant, 3 MB/s per stream) are rate limits, not capacity
+  ingestion_rate_mb: 1024
+  ingestion_burst_size_mb: 1024
+  per_stream_rate_limit: 512MB
+  per_stream_rate_limit_burst: 1024MB
+  # bench: top-N over ~330 URIs plus headroom; long scans need more than 1 min
+  max_query_series: 1000
+  query_timeout: 10m
+
+query_range:
+  # bench: no whole-result cache, so repeated queries do real work
+  cache_results: false
+
+ruler:
+  alertmanager_url: http://localhost:9093
+
+analytics:
+  reporting_enabled: false

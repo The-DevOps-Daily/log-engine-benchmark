@@ -1,0 +1,9 @@
+# 2026-12-19T02:22:56Z final allocated bytes (du -s -B1) of /data/loki and children; apparent sizes prefixed
+2004111360	/data/loki
+2003972096	/data/loki/chunks
+4096	/data/loki/compactor
+4096	/data/loki/rules
+40960	/data/loki/tsdb-shipper-active
+77824	/data/loki/tsdb-shipper-cache
+8192	/data/loki/wal
+apparent 1998450615	/data/loki

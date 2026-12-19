@@ -1,0 +1,43 @@
+[
+  {
+    "id": "q2_fulltext",
+    "name": "Full-text search, Loki scoped to app logs with {kind=\"app\"}",
+    "shape": "count",
+    "es": {
+      "body": {
+        "size": 0,
+        "track_total_hits": true,
+        "query": {
+          "bool": {
+            "filter": [
+              {
+                "range": {
+                  "@timestamp": {
+                    "gte": "{{START}}",
+                    "lt": "{{END}}"
+                  }
+                }
+              },
+              {
+                "match": {
+                  "message": "timeout"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "loki": {
+      "type": "instant",
+      "time": "{{END}}",
+      "query": "sum(count_over_time({kind=\"app\"} |= `timeout` [24h]))"
+    },
+    "oo": {
+      "start": "{{START}}",
+      "end": "{{END}}",
+      "size": 1,
+      "sql": "SELECT count(*) AS c FROM \"nginx\" WHERE match_all('timeout')"
+    }
+  }
+]

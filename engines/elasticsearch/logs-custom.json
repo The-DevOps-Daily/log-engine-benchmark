@@ -1,0 +1,24 @@
+{
+  "template": {
+    "settings": { "index": { "number_of_replicas": 0 } },
+    "mappings": {
+      "properties": {
+        "app": { "type": "keyword" },
+        "instance": { "type": "keyword" },
+        "kind": { "type": "keyword" },
+        "remote_addr": { "type": "ip" },
+        "request_method": { "type": "keyword" },
+        "uri": { "type": "keyword" },
+        "status": { "type": "short" },
+        "body_bytes_sent": { "type": "long" },
+        "request_time": { "type": "float" },
+        "http_referer": { "type": "keyword" },
+        "http_user_agent": { "type": "keyword" },
+        "request_id": { "type": "keyword" },
+        "user_id": { "type": "keyword" },
+        "level": { "type": "keyword" },
+        "message": { "type": "match_only_text" }
+      }
+    }
+  }
+}

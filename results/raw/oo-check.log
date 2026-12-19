@@ -1,0 +1,8 @@
+2026/12/18 23:29:31 oo warm r0 q2_fulltext 152.5 ms ok=true got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:31 oo warm r0 q7_request_id 141.8 ms ok=true docs=1 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:32 oo warm r0 q5_top_uris 880.7 ms ok=true top=/:5458548 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:33 oo warm r0 q4_top_status 631.6 ms ok=true top=200:19892746 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:33 oo warm r0 q1_status_502 173.1 ms ok=true got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:33 oo warm r0 q3_hour_count 13.2 ms ok=true got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:33 oo warm r0 q8_checkout_tail 63.7 ms ok=true docs=100 result_cache_ratio=0 cached_ratio=0
+2026/12/18 23:29:34 oo warm r0 q6_regex 983.3 ms ok=true got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0

@@ -1,0 +1,20 @@
+{
+  "batch_lines": 10000,
+  "batch_ms_max": 1512.459,
+  "batch_ms_p50": 554.185,
+  "batch_ms_p95": 885.067,
+  "batches": 3000,
+  "code_stamp": "0b6b44f839cca9f8",
+  "dataset_sha256": "21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953",
+  "engine": "loki",
+  "failed_docs": 0,
+  "finished_unix": 1797634926,
+  "lines": 30000000,
+  "lines_per_sec": 111731.57296404606,
+  "raw_bytes": 12254127416,
+  "raw_mb_per_sec": 45.63909771638404,
+  "retries": 0,
+  "seconds": 268.500650301,
+  "started_unix": 1797634657,
+  "workers": 8
+}

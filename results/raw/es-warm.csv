@@ -1,0 +1,258 @@
+# engine=es phase=warm dataset_sha256=21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953 code_stamp=0b6b44f839cca9f8 started=2026-12-18T23:18:19Z
+engine,phase,round,query,ms,engine_ms,ok,http,reset_ms,detail
+es,warmup,0,q8_checkout_tail,70.48,50.00,true,200,NaN,docs=100
+es,warmup,0,q2_fulltext,11.00,6.00,true,200,NaN,got=224914 want=224914
+es,warmup,0,q1_status_502,19.71,11.00,true,200,NaN,got=127954 want=127954
+es,warmup,0,q3_hour_count,30.86,26.00,true,200,NaN,got=1991462 want=1991462
+es,warmup,0,q6_regex,160.50,152.00,true,200,NaN,got=1275116 want=1275116
+es,warmup,0,q7_request_id,20.08,14.00,true,200,NaN,docs=1
+es,warmup,0,q5_top_uris,295.45,288.00,true,200,NaN,top=/:5458548
+es,warmup,0,q4_top_status,1837.94,1832.00,true,200,NaN,top=200:19892746
+es,warmup,1,q4_top_status,1605.24,1598.00,true,200,NaN,top=200:19892746
+es,warmup,1,q6_regex,30.73,25.00,true,200,NaN,got=1275116 want=1275116
+es,warmup,1,q2_fulltext,16.05,9.00,true,200,NaN,got=224914 want=224914
+es,warmup,1,q8_checkout_tail,71.21,57.00,true,200,NaN,docs=100
+es,warmup,1,q7_request_id,13.68,8.00,true,200,NaN,docs=1
+es,warmup,1,q3_hour_count,26.95,20.00,true,200,NaN,got=1991462 want=1991462
+es,warmup,1,q5_top_uris,239.44,234.00,true,200,NaN,top=/:5458548
+es,warmup,1,q1_status_502,16.08,11.00,true,200,NaN,got=127954 want=127954
+es,warm,0,q1_status_502,15.67,10.00,true,200,NaN,got=127954 want=127954
+es,warm,0,q2_fulltext,9.90,5.00,true,200,NaN,got=224914 want=224914
+es,warm,0,q7_request_id,13.90,9.00,true,200,NaN,docs=1
+es,warm,0,q6_regex,20.90,16.00,true,200,NaN,got=1275116 want=1275116
+es,warm,0,q5_top_uris,217.31,212.00,true,200,NaN,top=/:5458548
+es,warm,0,q8_checkout_tail,74.14,63.00,true,200,NaN,docs=100
+es,warm,0,q3_hour_count,22.39,15.00,true,200,NaN,got=1991462 want=1991462
+es,warm,0,q4_top_status,1522.73,1515.00,true,200,NaN,top=200:19892746
+es,warm,1,q5_top_uris,234.66,229.00,true,200,NaN,top=/:5458548
+es,warm,1,q4_top_status,1507.17,1502.00,true,200,NaN,top=200:19892746
+es,warm,1,q6_regex,20.96,16.00,true,200,NaN,got=1275116 want=1275116
+es,warm,1,q1_status_502,15.00,9.00,true,200,NaN,got=127954 want=127954
+es,warm,1,q3_hour_count,16.19,11.00,true,200,NaN,got=1991462 want=1991462
+es,warm,1,q2_fulltext,13.99,9.00,true,200,NaN,got=224914 want=224914
+es,warm,1,q8_checkout_tail,55.07,45.00,true,200,NaN,docs=100
+es,warm,1,q7_request_id,61.95,57.00,true,200,NaN,docs=1
+es,warm,2,q2_fulltext,14.79,8.00,true,200,NaN,got=224914 want=224914
+es,warm,2,q1_status_502,16.71,11.00,true,200,NaN,got=127954 want=127954
+es,warm,2,q6_regex,26.11,21.00,true,200,NaN,got=1275116 want=1275116
+es,warm,2,q7_request_id,19.46,14.00,true,200,NaN,docs=1
+es,warm,2,q4_top_status,1797.67,1792.00,true,200,NaN,top=200:19892746
+es,warm,2,q8_checkout_tail,73.57,62.00,true,200,NaN,docs=100
+es,warm,2,q5_top_uris,266.06,243.00,true,200,NaN,top=/:5458548
+es,warm,2,q3_hour_count,13.24,8.00,true,200,NaN,got=1991462 want=1991462
+es,warm,3,q4_top_status,1751.97,1745.00,true,200,NaN,top=200:19892746
+es,warm,3,q1_status_502,13.33,8.00,true,200,NaN,got=127954 want=127954
+es,warm,3,q6_regex,23.03,18.00,true,200,NaN,got=1275116 want=1275116
+es,warm,3,q8_checkout_tail,63.85,52.00,true,200,NaN,docs=100
+es,warm,3,q3_hour_count,18.39,11.00,true,200,NaN,got=1991462 want=1991462
+es,warm,3,q2_fulltext,11.52,6.00,true,200,NaN,got=224914 want=224914
+es,warm,3,q5_top_uris,253.96,249.00,true,200,NaN,top=/:5458548
+es,warm,3,q7_request_id,21.23,12.00,true,200,NaN,docs=1
+es,warm,4,q6_regex,19.65,14.00,true,200,NaN,got=1275116 want=1275116
+es,warm,4,q8_checkout_tail,52.50,43.00,true,200,NaN,docs=100
+es,warm,4,q2_fulltext,14.96,9.00,true,200,NaN,got=224914 want=224914
+es,warm,4,q5_top_uris,220.62,210.00,true,200,NaN,top=/:5458548
+es,warm,4,q3_hour_count,17.46,10.00,true,200,NaN,got=1991462 want=1991462
+es,warm,4,q7_request_id,13.08,8.00,true,200,NaN,docs=1
+es,warm,4,q1_status_502,16.29,6.00,true,200,NaN,got=127954 want=127954
+es,warm,4,q4_top_status,1765.94,1761.00,true,200,NaN,top=200:19892746
+es,warm,5,q8_checkout_tail,45.80,36.00,true,200,NaN,docs=100
+es,warm,5,q1_status_502,10.60,6.00,true,200,NaN,got=127954 want=127954
+es,warm,5,q3_hour_count,10.50,6.00,true,200,NaN,got=1991462 want=1991462
+es,warm,5,q4_top_status,1425.49,1420.00,true,200,NaN,top=200:19892746
+es,warm,5,q7_request_id,12.66,7.00,true,200,NaN,docs=1
+es,warm,5,q2_fulltext,9.09,5.00,true,200,NaN,got=224914 want=224914
+es,warm,5,q5_top_uris,215.08,210.00,true,200,NaN,top=/:5458548
+es,warm,5,q6_regex,18.71,13.00,true,200,NaN,got=1275116 want=1275116
+es,warm,6,q4_top_status,1721.14,1716.00,true,200,NaN,top=200:19892746
+es,warm,6,q1_status_502,12.44,8.00,true,200,NaN,got=127954 want=127954
+es,warm,6,q3_hour_count,10.08,6.00,true,200,NaN,got=1991462 want=1991462
+es,warm,6,q7_request_id,12.94,8.00,true,200,NaN,docs=1
+es,warm,6,q8_checkout_tail,43.08,34.00,true,200,NaN,docs=100
+es,warm,6,q5_top_uris,190.38,186.00,true,200,NaN,top=/:5458548
+es,warm,6,q2_fulltext,8.21,4.00,true,200,NaN,got=224914 want=224914
+es,warm,6,q6_regex,15.34,11.00,true,200,NaN,got=1275116 want=1275116
+es,warm,7,q6_regex,14.43,9.00,true,200,NaN,got=1275116 want=1275116
+es,warm,7,q7_request_id,11.55,6.00,true,200,NaN,docs=1
+es,warm,7,q1_status_502,10.26,6.00,true,200,NaN,got=127954 want=127954
+es,warm,7,q5_top_uris,188.72,183.00,true,200,NaN,top=/:5458548
+es,warm,7,q4_top_status,1377.63,1373.00,true,200,NaN,top=200:19892746
+es,warm,7,q2_fulltext,8.33,4.00,true,200,NaN,got=224914 want=224914
+es,warm,7,q8_checkout_tail,44.10,37.00,true,200,NaN,docs=100
+es,warm,7,q3_hour_count,7.69,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,8,q4_top_status,1759.82,1751.00,true,200,NaN,top=200:19892746
+es,warm,8,q6_regex,16.28,12.00,true,200,NaN,got=1275116 want=1275116
+es,warm,8,q1_status_502,13.96,10.00,true,200,NaN,got=127954 want=127954
+es,warm,8,q8_checkout_tail,46.59,37.00,true,200,NaN,docs=100
+es,warm,8,q7_request_id,11.27,6.00,true,200,NaN,docs=1
+es,warm,8,q5_top_uris,185.94,181.00,true,200,NaN,top=/:5458548
+es,warm,8,q3_hour_count,10.44,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,8,q2_fulltext,8.85,4.00,true,200,NaN,got=224914 want=224914
+es,warm,9,q7_request_id,11.79,7.00,true,200,NaN,docs=1
+es,warm,9,q4_top_status,1501.76,1497.00,true,200,NaN,top=200:19892746
+es,warm,9,q1_status_502,11.86,8.00,true,200,NaN,got=127954 want=127954
+es,warm,9,q5_top_uris,164.98,161.00,true,200,NaN,top=/:5458548
+es,warm,9,q8_checkout_tail,53.00,45.00,true,200,NaN,docs=100
+es,warm,9,q2_fulltext,12.44,5.00,true,200,NaN,got=224914 want=224914
+es,warm,9,q3_hour_count,7.67,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,9,q6_regex,22.70,16.00,true,200,NaN,got=1275116 want=1275116
+es,warm,10,q8_checkout_tail,44.11,35.00,true,200,NaN,docs=100
+es,warm,10,q7_request_id,12.26,8.00,true,200,NaN,docs=1
+es,warm,10,q6_regex,16.90,11.00,true,200,NaN,got=1275116 want=1275116
+es,warm,10,q5_top_uris,172.73,167.00,true,200,NaN,top=/:5458548
+es,warm,10,q2_fulltext,8.96,5.00,true,200,NaN,got=224914 want=224914
+es,warm,10,q4_top_status,1509.54,1502.00,true,200,NaN,top=200:19892746
+es,warm,10,q3_hour_count,8.89,5.00,true,200,NaN,got=1991462 want=1991462
+es,warm,10,q1_status_502,11.73,8.00,true,200,NaN,got=127954 want=127954
+es,warm,11,q1_status_502,13.11,9.00,true,200,NaN,got=127954 want=127954
+es,warm,11,q5_top_uris,173.34,169.00,true,200,NaN,top=/:5458548
+es,warm,11,q3_hour_count,7.80,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,11,q7_request_id,11.69,6.00,true,200,NaN,docs=1
+es,warm,11,q4_top_status,1670.67,1620.00,true,200,NaN,top=200:19892746
+es,warm,11,q2_fulltext,9.67,5.00,true,200,NaN,got=224914 want=224914
+es,warm,11,q8_checkout_tail,48.43,41.00,true,200,NaN,docs=100
+es,warm,11,q6_regex,16.32,12.00,true,200,NaN,got=1275116 want=1275116
+es,warm,12,q6_regex,16.11,12.00,true,200,NaN,got=1275116 want=1275116
+es,warm,12,q7_request_id,10.35,6.00,true,200,NaN,docs=1
+es,warm,12,q3_hour_count,8.65,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,12,q2_fulltext,9.57,5.00,true,200,NaN,got=224914 want=224914
+es,warm,12,q5_top_uris,185.90,181.00,true,200,NaN,top=/:5458548
+es,warm,12,q8_checkout_tail,47.35,40.00,true,200,NaN,docs=100
+es,warm,12,q4_top_status,1476.07,1471.00,true,200,NaN,top=200:19892746
+es,warm,12,q1_status_502,12.05,7.00,true,200,NaN,got=127954 want=127954
+es,warm,13,q4_top_status,1544.70,1540.00,true,200,NaN,top=200:19892746
+es,warm,13,q7_request_id,13.41,7.00,true,200,NaN,docs=1
+es,warm,13,q8_checkout_tail,51.67,43.00,true,200,NaN,docs=100
+es,warm,13,q3_hour_count,9.15,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,13,q1_status_502,10.36,6.00,true,200,NaN,got=127954 want=127954
+es,warm,13,q2_fulltext,13.04,8.00,true,200,NaN,got=224914 want=224914
+es,warm,13,q6_regex,31.15,18.00,true,200,NaN,got=1275116 want=1275116
+es,warm,13,q5_top_uris,188.86,184.00,true,200,NaN,top=/:5458548
+es,warm,14,q3_hour_count,9.37,5.00,true,200,NaN,got=1991462 want=1991462
+es,warm,14,q1_status_502,11.86,7.00,true,200,NaN,got=127954 want=127954
+es,warm,14,q7_request_id,11.07,6.00,true,200,NaN,docs=1
+es,warm,14,q4_top_status,1744.05,1739.00,true,200,NaN,top=200:19892746
+es,warm,14,q6_regex,28.16,18.00,true,200,NaN,got=1275116 want=1275116
+es,warm,14,q5_top_uris,237.39,226.00,true,200,NaN,top=/:5458548
+es,warm,14,q8_checkout_tail,78.21,51.00,true,200,NaN,docs=100
+es,warm,14,q2_fulltext,16.23,9.00,true,200,NaN,got=224914 want=224914
+es,warm,15,q3_hour_count,13.34,8.00,true,200,NaN,got=1991462 want=1991462
+es,warm,15,q5_top_uris,220.88,216.00,true,200,NaN,top=/:5458548
+es,warm,15,q4_top_status,1638.63,1634.00,true,200,NaN,top=200:19892746
+es,warm,15,q1_status_502,11.14,6.00,true,200,NaN,got=127954 want=127954
+es,warm,15,q6_regex,16.11,12.00,true,200,NaN,got=1275116 want=1275116
+es,warm,15,q8_checkout_tail,57.91,50.00,true,200,NaN,docs=100
+es,warm,15,q2_fulltext,9.85,6.00,true,200,NaN,got=224914 want=224914
+es,warm,15,q7_request_id,11.45,6.00,true,200,NaN,docs=1
+es,warm,16,q2_fulltext,10.24,5.00,true,200,NaN,got=224914 want=224914
+es,warm,16,q1_status_502,13.27,9.00,true,200,NaN,got=127954 want=127954
+es,warm,16,q6_regex,17.25,13.00,true,200,NaN,got=1275116 want=1275116
+es,warm,16,q8_checkout_tail,60.38,48.00,true,200,NaN,docs=100
+es,warm,16,q5_top_uris,187.64,183.00,true,200,NaN,top=/:5458548
+es,warm,16,q3_hour_count,9.16,5.00,true,200,NaN,got=1991462 want=1991462
+es,warm,16,q4_top_status,1580.98,1569.00,true,200,NaN,top=200:19892746
+es,warm,16,q7_request_id,10.95,7.00,true,200,NaN,docs=1
+es,warm,17,q1_status_502,9.61,6.00,true,200,NaN,got=127954 want=127954
+es,warm,17,q3_hour_count,7.50,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,17,q4_top_status,1614.39,1610.00,true,200,NaN,top=200:19892746
+es,warm,17,q2_fulltext,8.06,4.00,true,200,NaN,got=224914 want=224914
+es,warm,17,q8_checkout_tail,44.53,37.00,true,200,NaN,docs=100
+es,warm,17,q6_regex,14.62,11.00,true,200,NaN,got=1275116 want=1275116
+es,warm,17,q7_request_id,9.73,6.00,true,200,NaN,docs=1
+es,warm,17,q5_top_uris,175.95,172.00,true,200,NaN,top=/:5458548
+es,warm,18,q5_top_uris,170.87,167.00,true,200,NaN,top=/:5458548
+es,warm,18,q4_top_status,1580.05,1569.00,true,200,NaN,top=200:19892746
+es,warm,18,q6_regex,19.54,14.00,true,200,NaN,got=1275116 want=1275116
+es,warm,18,q2_fulltext,11.30,6.00,true,200,NaN,got=224914 want=224914
+es,warm,18,q3_hour_count,8.49,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,18,q1_status_502,12.38,6.00,true,200,NaN,got=127954 want=127954
+es,warm,18,q7_request_id,15.49,10.00,true,200,NaN,docs=1
+es,warm,18,q8_checkout_tail,63.60,51.00,true,200,NaN,docs=100
+es,warm,19,q8_checkout_tail,74.68,66.00,true,200,NaN,docs=100
+es,warm,19,q6_regex,18.38,12.00,true,200,NaN,got=1275116 want=1275116
+es,warm,19,q5_top_uris,125.56,118.00,true,200,NaN,top=/:5458548
+es,warm,19,q3_hour_count,21.62,7.00,true,200,NaN,got=1991462 want=1991462
+es,warm,19,q4_top_status,1638.94,1633.00,true,200,NaN,top=200:19892746
+es,warm,19,q7_request_id,15.64,9.00,true,200,NaN,docs=1
+es,warm,19,q2_fulltext,13.55,4.00,true,200,NaN,got=224914 want=224914
+es,warm,19,q1_status_502,12.04,7.00,true,200,NaN,got=127954 want=127954
+es,warm,20,q3_hour_count,9.62,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,20,q5_top_uris,134.46,129.00,true,200,NaN,top=/:5458548
+es,warm,20,q2_fulltext,9.82,5.00,true,200,NaN,got=224914 want=224914
+es,warm,20,q4_top_status,1596.59,1592.00,true,200,NaN,top=200:19892746
+es,warm,20,q1_status_502,8.91,5.00,true,200,NaN,got=127954 want=127954
+es,warm,20,q8_checkout_tail,46.05,37.00,true,200,NaN,docs=100
+es,warm,20,q7_request_id,10.91,6.00,true,200,NaN,docs=1
+es,warm,20,q6_regex,11.90,8.00,true,200,NaN,got=1275116 want=1275116
+es,warm,21,q8_checkout_tail,39.03,32.00,true,200,NaN,docs=100
+es,warm,21,q7_request_id,10.12,6.00,true,200,NaN,docs=1
+es,warm,21,q4_top_status,1537.92,1534.00,true,200,NaN,top=200:19892746
+es,warm,21,q6_regex,12.62,8.00,true,200,NaN,got=1275116 want=1275116
+es,warm,21,q2_fulltext,7.52,4.00,true,200,NaN,got=224914 want=224914
+es,warm,21,q3_hour_count,6.99,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,21,q1_status_502,10.31,6.00,true,200,NaN,got=127954 want=127954
+es,warm,21,q5_top_uris,101.32,97.00,true,200,NaN,top=/:5458548
+es,warm,22,q5_top_uris,101.33,98.00,true,200,NaN,top=/:5458548
+es,warm,22,q4_top_status,1434.45,1430.00,true,200,NaN,top=200:19892746
+es,warm,22,q1_status_502,12.98,6.00,true,200,NaN,got=127954 want=127954
+es,warm,22,q6_regex,13.24,8.00,true,200,NaN,got=1275116 want=1275116
+es,warm,22,q8_checkout_tail,46.06,38.00,true,200,NaN,docs=100
+es,warm,22,q3_hour_count,8.15,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,22,q7_request_id,10.15,6.00,true,200,NaN,docs=1
+es,warm,22,q2_fulltext,7.27,4.00,true,200,NaN,got=224914 want=224914
+es,warm,23,q2_fulltext,7.48,4.00,true,200,NaN,got=224914 want=224914
+es,warm,23,q8_checkout_tail,42.70,34.00,true,200,NaN,docs=100
+es,warm,23,q6_regex,11.88,8.00,true,200,NaN,got=1275116 want=1275116
+es,warm,23,q4_top_status,1737.40,1732.00,true,200,NaN,top=200:19892746
+es,warm,23,q5_top_uris,122.48,118.00,true,200,NaN,top=/:5458548
+es,warm,23,q1_status_502,9.49,6.00,true,200,NaN,got=127954 want=127954
+es,warm,23,q3_hour_count,7.36,4.00,true,200,NaN,got=1991462 want=1991462
+es,warm,23,q7_request_id,11.53,8.00,true,200,NaN,docs=1
+es,warm,24,q6_regex,13.01,9.00,true,200,NaN,got=1275116 want=1275116
+es,warm,24,q7_request_id,12.25,8.00,true,200,NaN,docs=1
+es,warm,24,q1_status_502,8.88,5.00,true,200,NaN,got=127954 want=127954
+es,warm,24,q8_checkout_tail,52.86,44.00,true,200,NaN,docs=100
+es,warm,24,q5_top_uris,109.60,105.00,true,200,NaN,top=/:5458548
+es,warm,24,q4_top_status,1457.91,1452.00,true,200,NaN,top=200:19892746
+es,warm,24,q3_hour_count,7.26,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,24,q2_fulltext,9.17,4.00,true,200,NaN,got=224914 want=224914
+es,warm,25,q4_top_status,1572.77,1568.00,true,200,NaN,top=200:19892746
+es,warm,25,q5_top_uris,120.76,115.00,true,200,NaN,top=/:5458548
+es,warm,25,q7_request_id,10.48,6.00,true,200,NaN,docs=1
+es,warm,25,q8_checkout_tail,49.74,42.00,true,200,NaN,docs=100
+es,warm,25,q6_regex,13.95,10.00,true,200,NaN,got=1275116 want=1275116
+es,warm,25,q3_hour_count,7.05,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,25,q1_status_502,9.03,5.00,true,200,NaN,got=127954 want=127954
+es,warm,25,q2_fulltext,7.59,4.00,true,200,NaN,got=224914 want=224914
+es,warm,26,q6_regex,11.25,7.00,true,200,NaN,got=1275116 want=1275116
+es,warm,26,q3_hour_count,6.92,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,26,q8_checkout_tail,41.54,34.00,true,200,NaN,docs=100
+es,warm,26,q4_top_status,1644.70,1640.00,true,200,NaN,top=200:19892746
+es,warm,26,q1_status_502,7.88,4.00,true,200,NaN,got=127954 want=127954
+es,warm,26,q5_top_uris,123.72,120.00,true,200,NaN,top=/:5458548
+es,warm,26,q2_fulltext,6.41,3.00,true,200,NaN,got=224914 want=224914
+es,warm,26,q7_request_id,8.20,4.00,true,200,NaN,docs=1
+es,warm,27,q4_top_status,1433.63,1430.00,true,200,NaN,top=200:19892746
+es,warm,27,q3_hour_count,6.50,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,27,q8_checkout_tail,36.70,30.00,true,200,NaN,docs=100
+es,warm,27,q1_status_502,8.01,4.00,true,200,NaN,got=127954 want=127954
+es,warm,27,q7_request_id,9.33,5.00,true,200,NaN,docs=1
+es,warm,27,q6_regex,13.96,10.00,true,200,NaN,got=1275116 want=1275116
+es,warm,27,q5_top_uris,102.86,99.00,true,200,NaN,top=/:5458548
+es,warm,27,q2_fulltext,6.52,3.00,true,200,NaN,got=224914 want=224914
+es,warm,28,q1_status_502,7.70,4.00,true,200,NaN,got=127954 want=127954
+es,warm,28,q6_regex,10.46,7.00,true,200,NaN,got=1275116 want=1275116
+es,warm,28,q3_hour_count,6.53,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,28,q5_top_uris,104.29,100.00,true,200,NaN,top=/:5458548
+es,warm,28,q2_fulltext,7.05,3.00,true,200,NaN,got=224914 want=224914
+es,warm,28,q8_checkout_tail,40.33,31.00,true,200,NaN,docs=100
+es,warm,28,q4_top_status,1419.81,1415.00,true,200,NaN,top=200:19892746
+es,warm,28,q7_request_id,14.41,7.00,true,200,NaN,docs=1
+es,warm,29,q8_checkout_tail,39.75,32.00,true,200,NaN,docs=100
+es,warm,29,q7_request_id,9.47,6.00,true,200,NaN,docs=1
+es,warm,29,q1_status_502,7.62,4.00,true,200,NaN,got=127954 want=127954
+es,warm,29,q3_hour_count,6.41,3.00,true,200,NaN,got=1991462 want=1991462
+es,warm,29,q5_top_uris,110.69,107.00,true,200,NaN,top=/:5458548
+es,warm,29,q6_regex,10.70,7.00,true,200,NaN,got=1275116 want=1275116
+es,warm,29,q4_top_status,1499.71,1495.00,true,200,NaN,top=200:19892746
+es,warm,29,q2_fulltext,7.83,4.00,true,200,NaN,got=224914 want=224914

@@ -1,0 +1,10 @@
+# 2026-12-19T02:22:56Z final allocated bytes (du -s -B1) of /data/es and children; apparent sizes prefixed
+4743434240	/data/es
+167936	/data/es/_state
+4743249920	/data/es/indices
+0	/data/es/node.lock
+4096	/data/es/nodes
+8192	/data/es/snapshot_cache
+apparent 4742687562	/data/es
+30000000 4742528053
+segments: 39

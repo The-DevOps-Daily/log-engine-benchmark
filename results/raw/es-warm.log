@@ -1,0 +1,256 @@
+2026/12/18 23:18:19 es warmup r0 q8_checkout_tail 70.5 ms ok=true docs=100
+2026/12/18 23:18:19 es warmup r0 q2_fulltext 11.0 ms ok=true got=224914 want=224914
+2026/12/18 23:18:19 es warmup r0 q1_status_502 19.7 ms ok=true got=127954 want=127954
+2026/12/18 23:18:20 es warmup r0 q3_hour_count 30.9 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:20 es warmup r0 q6_regex 160.5 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:20 es warmup r0 q7_request_id 20.1 ms ok=true docs=1
+2026/12/18 23:18:20 es warmup r0 q5_top_uris 295.4 ms ok=true top=/:5458548
+2026/12/18 23:18:22 es warmup r0 q4_top_status 1837.9 ms ok=true top=200:19892746
+2026/12/18 23:18:23 es warmup r1 q4_top_status 1605.2 ms ok=true top=200:19892746
+2026/12/18 23:18:23 es warmup r1 q6_regex 30.7 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:23 es warmup r1 q2_fulltext 16.1 ms ok=true got=224914 want=224914
+2026/12/18 23:18:24 es warmup r1 q8_checkout_tail 71.2 ms ok=true docs=100
+2026/12/18 23:18:24 es warmup r1 q7_request_id 13.7 ms ok=true docs=1
+2026/12/18 23:18:24 es warmup r1 q3_hour_count 26.9 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:24 es warmup r1 q5_top_uris 239.4 ms ok=true top=/:5458548
+2026/12/18 23:18:24 es warmup r1 q1_status_502 16.1 ms ok=true got=127954 want=127954
+2026/12/18 23:18:24 es warm r0 q1_status_502 15.7 ms ok=true got=127954 want=127954
+2026/12/18 23:18:24 es warm r0 q2_fulltext 9.9 ms ok=true got=224914 want=224914
+2026/12/18 23:18:24 es warm r0 q7_request_id 13.9 ms ok=true docs=1
+2026/12/18 23:18:24 es warm r0 q6_regex 20.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:24 es warm r0 q5_top_uris 217.3 ms ok=true top=/:5458548
+2026/12/18 23:18:24 es warm r0 q8_checkout_tail 74.1 ms ok=true docs=100
+2026/12/18 23:18:24 es warm r0 q3_hour_count 22.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:26 es warm r0 q4_top_status 1522.7 ms ok=true top=200:19892746
+2026/12/18 23:18:26 es warm r1 q5_top_uris 234.7 ms ok=true top=/:5458548
+2026/12/18 23:18:27 es warm r1 q4_top_status 1507.2 ms ok=true top=200:19892746
+2026/12/18 23:18:28 es warm r1 q6_regex 21.0 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:28 es warm r1 q1_status_502 15.0 ms ok=true got=127954 want=127954
+2026/12/18 23:18:28 es warm r1 q3_hour_count 16.2 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:28 es warm r1 q2_fulltext 14.0 ms ok=true got=224914 want=224914
+2026/12/18 23:18:28 es warm r1 q8_checkout_tail 55.1 ms ok=true docs=100
+2026/12/18 23:18:28 es warm r1 q7_request_id 62.0 ms ok=true docs=1
+2026/12/18 23:18:28 es warm r2 q2_fulltext 14.8 ms ok=true got=224914 want=224914
+2026/12/18 23:18:28 es warm r2 q1_status_502 16.7 ms ok=true got=127954 want=127954
+2026/12/18 23:18:28 es warm r2 q6_regex 26.1 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:28 es warm r2 q7_request_id 19.5 ms ok=true docs=1
+2026/12/18 23:18:30 es warm r2 q4_top_status 1797.7 ms ok=true top=200:19892746
+2026/12/18 23:18:30 es warm r2 q8_checkout_tail 73.6 ms ok=true docs=100
+2026/12/18 23:18:30 es warm r2 q5_top_uris 266.1 ms ok=true top=/:5458548
+2026/12/18 23:18:30 es warm r2 q3_hour_count 13.2 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:32 es warm r3 q4_top_status 1752.0 ms ok=true top=200:19892746
+2026/12/18 23:18:32 es warm r3 q1_status_502 13.3 ms ok=true got=127954 want=127954
+2026/12/18 23:18:32 es warm r3 q6_regex 23.0 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:32 es warm r3 q8_checkout_tail 63.9 ms ok=true docs=100
+2026/12/18 23:18:32 es warm r3 q3_hour_count 18.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:32 es warm r3 q2_fulltext 11.5 ms ok=true got=224914 want=224914
+2026/12/18 23:18:32 es warm r3 q5_top_uris 254.0 ms ok=true top=/:5458548
+2026/12/18 23:18:32 es warm r3 q7_request_id 21.2 ms ok=true docs=1
+2026/12/18 23:18:32 es warm r4 q6_regex 19.7 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:32 es warm r4 q8_checkout_tail 52.5 ms ok=true docs=100
+2026/12/18 23:18:32 es warm r4 q2_fulltext 15.0 ms ok=true got=224914 want=224914
+2026/12/18 23:18:32 es warm r4 q5_top_uris 220.6 ms ok=true top=/:5458548
+2026/12/18 23:18:32 es warm r4 q3_hour_count 17.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:32 es warm r4 q7_request_id 13.1 ms ok=true docs=1
+2026/12/18 23:18:32 es warm r4 q1_status_502 16.3 ms ok=true got=127954 want=127954
+2026/12/18 23:18:34 es warm r4 q4_top_status 1765.9 ms ok=true top=200:19892746
+2026/12/18 23:18:34 es warm r5 q8_checkout_tail 45.8 ms ok=true docs=100
+2026/12/18 23:18:34 es warm r5 q1_status_502 10.6 ms ok=true got=127954 want=127954
+2026/12/18 23:18:34 es warm r5 q3_hour_count 10.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:36 es warm r5 q4_top_status 1425.5 ms ok=true top=200:19892746
+2026/12/18 23:18:36 es warm r5 q7_request_id 12.7 ms ok=true docs=1
+2026/12/18 23:18:36 es warm r5 q2_fulltext 9.1 ms ok=true got=224914 want=224914
+2026/12/18 23:18:36 es warm r5 q5_top_uris 215.1 ms ok=true top=/:5458548
+2026/12/18 23:18:36 es warm r5 q6_regex 18.7 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:38 es warm r6 q4_top_status 1721.1 ms ok=true top=200:19892746
+2026/12/18 23:18:38 es warm r6 q1_status_502 12.4 ms ok=true got=127954 want=127954
+2026/12/18 23:18:38 es warm r6 q3_hour_count 10.1 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:38 es warm r6 q7_request_id 12.9 ms ok=true docs=1
+2026/12/18 23:18:38 es warm r6 q8_checkout_tail 43.1 ms ok=true docs=100
+2026/12/18 23:18:38 es warm r6 q5_top_uris 190.4 ms ok=true top=/:5458548
+2026/12/18 23:18:38 es warm r6 q2_fulltext 8.2 ms ok=true got=224914 want=224914
+2026/12/18 23:18:38 es warm r6 q6_regex 15.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:38 es warm r7 q6_regex 14.4 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:38 es warm r7 q7_request_id 11.6 ms ok=true docs=1
+2026/12/18 23:18:38 es warm r7 q1_status_502 10.3 ms ok=true got=127954 want=127954
+2026/12/18 23:18:38 es warm r7 q5_top_uris 188.7 ms ok=true top=/:5458548
+2026/12/18 23:18:40 es warm r7 q4_top_status 1377.6 ms ok=true top=200:19892746
+2026/12/18 23:18:40 es warm r7 q2_fulltext 8.3 ms ok=true got=224914 want=224914
+2026/12/18 23:18:40 es warm r7 q8_checkout_tail 44.1 ms ok=true docs=100
+2026/12/18 23:18:40 es warm r7 q3_hour_count 7.7 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:41 es warm r8 q4_top_status 1759.8 ms ok=true top=200:19892746
+2026/12/18 23:18:41 es warm r8 q6_regex 16.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:41 es warm r8 q1_status_502 14.0 ms ok=true got=127954 want=127954
+2026/12/18 23:18:41 es warm r8 q8_checkout_tail 46.6 ms ok=true docs=100
+2026/12/18 23:18:41 es warm r8 q7_request_id 11.3 ms ok=true docs=1
+2026/12/18 23:18:42 es warm r8 q5_top_uris 185.9 ms ok=true top=/:5458548
+2026/12/18 23:18:42 es warm r8 q3_hour_count 10.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:42 es warm r8 q2_fulltext 8.9 ms ok=true got=224914 want=224914
+2026/12/18 23:18:42 es warm r9 q7_request_id 11.8 ms ok=true docs=1
+2026/12/18 23:18:43 es warm r9 q4_top_status 1501.8 ms ok=true top=200:19892746
+2026/12/18 23:18:43 es warm r9 q1_status_502 11.9 ms ok=true got=127954 want=127954
+2026/12/18 23:18:43 es warm r9 q5_top_uris 165.0 ms ok=true top=/:5458548
+2026/12/18 23:18:43 es warm r9 q8_checkout_tail 53.0 ms ok=true docs=100
+2026/12/18 23:18:43 es warm r9 q2_fulltext 12.4 ms ok=true got=224914 want=224914
+2026/12/18 23:18:43 es warm r9 q3_hour_count 7.7 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:43 es warm r9 q6_regex 22.7 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:44 es warm r10 q8_checkout_tail 44.1 ms ok=true docs=100
+2026/12/18 23:18:44 es warm r10 q7_request_id 12.3 ms ok=true docs=1
+2026/12/18 23:18:44 es warm r10 q6_regex 16.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:44 es warm r10 q5_top_uris 172.7 ms ok=true top=/:5458548
+2026/12/18 23:18:44 es warm r10 q2_fulltext 9.0 ms ok=true got=224914 want=224914
+2026/12/18 23:18:45 es warm r10 q4_top_status 1509.5 ms ok=true top=200:19892746
+2026/12/18 23:18:45 es warm r10 q3_hour_count 8.9 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:45 es warm r10 q1_status_502 11.7 ms ok=true got=127954 want=127954
+2026/12/18 23:18:45 es warm r11 q1_status_502 13.1 ms ok=true got=127954 want=127954
+2026/12/18 23:18:45 es warm r11 q5_top_uris 173.3 ms ok=true top=/:5458548
+2026/12/18 23:18:45 es warm r11 q3_hour_count 7.8 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:45 es warm r11 q7_request_id 11.7 ms ok=true docs=1
+2026/12/18 23:18:47 es warm r11 q4_top_status 1670.7 ms ok=true top=200:19892746
+2026/12/18 23:18:47 es warm r11 q2_fulltext 9.7 ms ok=true got=224914 want=224914
+2026/12/18 23:18:47 es warm r11 q8_checkout_tail 48.4 ms ok=true docs=100
+2026/12/18 23:18:47 es warm r11 q6_regex 16.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:47 es warm r12 q6_regex 16.1 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:47 es warm r12 q7_request_id 10.4 ms ok=true docs=1
+2026/12/18 23:18:47 es warm r12 q3_hour_count 8.7 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:47 es warm r12 q2_fulltext 9.6 ms ok=true got=224914 want=224914
+2026/12/18 23:18:47 es warm r12 q5_top_uris 185.9 ms ok=true top=/:5458548
+2026/12/18 23:18:47 es warm r12 q8_checkout_tail 47.4 ms ok=true docs=100
+2026/12/18 23:18:49 es warm r12 q4_top_status 1476.1 ms ok=true top=200:19892746
+2026/12/18 23:18:49 es warm r12 q1_status_502 12.1 ms ok=true got=127954 want=127954
+2026/12/18 23:18:51 es warm r13 q4_top_status 1544.7 ms ok=true top=200:19892746
+2026/12/18 23:18:51 es warm r13 q7_request_id 13.4 ms ok=true docs=1
+2026/12/18 23:18:51 es warm r13 q8_checkout_tail 51.7 ms ok=true docs=100
+2026/12/18 23:18:51 es warm r13 q3_hour_count 9.2 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:51 es warm r13 q1_status_502 10.4 ms ok=true got=127954 want=127954
+2026/12/18 23:18:51 es warm r13 q2_fulltext 13.0 ms ok=true got=224914 want=224914
+2026/12/18 23:18:51 es warm r13 q6_regex 31.2 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:51 es warm r13 q5_top_uris 188.9 ms ok=true top=/:5458548
+2026/12/18 23:18:51 es warm r14 q3_hour_count 9.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:51 es warm r14 q1_status_502 11.9 ms ok=true got=127954 want=127954
+2026/12/18 23:18:51 es warm r14 q7_request_id 11.1 ms ok=true docs=1
+2026/12/18 23:18:53 es warm r14 q4_top_status 1744.1 ms ok=true top=200:19892746
+2026/12/18 23:18:53 es warm r14 q6_regex 28.2 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:53 es warm r14 q5_top_uris 237.4 ms ok=true top=/:5458548
+2026/12/18 23:18:53 es warm r14 q8_checkout_tail 78.2 ms ok=true docs=100
+2026/12/18 23:18:53 es warm r14 q2_fulltext 16.2 ms ok=true got=224914 want=224914
+2026/12/18 23:18:53 es warm r15 q3_hour_count 13.3 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:53 es warm r15 q5_top_uris 220.9 ms ok=true top=/:5458548
+2026/12/18 23:18:55 es warm r15 q4_top_status 1638.6 ms ok=true top=200:19892746
+2026/12/18 23:18:55 es warm r15 q1_status_502 11.1 ms ok=true got=127954 want=127954
+2026/12/18 23:18:55 es warm r15 q6_regex 16.1 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:55 es warm r15 q8_checkout_tail 57.9 ms ok=true docs=100
+2026/12/18 23:18:55 es warm r15 q2_fulltext 9.8 ms ok=true got=224914 want=224914
+2026/12/18 23:18:55 es warm r15 q7_request_id 11.5 ms ok=true docs=1
+2026/12/18 23:18:55 es warm r16 q2_fulltext 10.2 ms ok=true got=224914 want=224914
+2026/12/18 23:18:55 es warm r16 q1_status_502 13.3 ms ok=true got=127954 want=127954
+2026/12/18 23:18:55 es warm r16 q6_regex 17.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:55 es warm r16 q8_checkout_tail 60.4 ms ok=true docs=100
+2026/12/18 23:18:55 es warm r16 q5_top_uris 187.6 ms ok=true top=/:5458548
+2026/12/18 23:18:55 es warm r16 q3_hour_count 9.2 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:57 es warm r16 q4_top_status 1581.0 ms ok=true top=200:19892746
+2026/12/18 23:18:57 es warm r16 q7_request_id 10.9 ms ok=true docs=1
+2026/12/18 23:18:57 es warm r17 q1_status_502 9.6 ms ok=true got=127954 want=127954
+2026/12/18 23:18:57 es warm r17 q3_hour_count 7.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:18:58 es warm r17 q4_top_status 1614.4 ms ok=true top=200:19892746
+2026/12/18 23:18:58 es warm r17 q2_fulltext 8.1 ms ok=true got=224914 want=224914
+2026/12/18 23:18:59 es warm r17 q8_checkout_tail 44.5 ms ok=true docs=100
+2026/12/18 23:18:59 es warm r17 q6_regex 14.6 ms ok=true got=1275116 want=1275116
+2026/12/18 23:18:59 es warm r17 q7_request_id 9.7 ms ok=true docs=1
+2026/12/18 23:18:59 es warm r17 q5_top_uris 175.9 ms ok=true top=/:5458548
+2026/12/18 23:18:59 es warm r18 q5_top_uris 170.9 ms ok=true top=/:5458548
+2026/12/18 23:19:00 es warm r18 q4_top_status 1580.0 ms ok=true top=200:19892746
+2026/12/18 23:19:00 es warm r18 q6_regex 19.5 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:00 es warm r18 q2_fulltext 11.3 ms ok=true got=224914 want=224914
+2026/12/18 23:19:01 es warm r18 q3_hour_count 8.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:01 es warm r18 q1_status_502 12.4 ms ok=true got=127954 want=127954
+2026/12/18 23:19:01 es warm r18 q7_request_id 15.5 ms ok=true docs=1
+2026/12/18 23:19:01 es warm r18 q8_checkout_tail 63.6 ms ok=true docs=100
+2026/12/18 23:19:01 es warm r19 q8_checkout_tail 74.7 ms ok=true docs=100
+2026/12/18 23:19:01 es warm r19 q6_regex 18.4 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:01 es warm r19 q5_top_uris 125.6 ms ok=true top=/:5458548
+2026/12/18 23:19:01 es warm r19 q3_hour_count 21.6 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:02 es warm r19 q4_top_status 1638.9 ms ok=true top=200:19892746
+2026/12/18 23:19:02 es warm r19 q7_request_id 15.6 ms ok=true docs=1
+2026/12/18 23:19:03 es warm r19 q2_fulltext 13.6 ms ok=true got=224914 want=224914
+2026/12/18 23:19:03 es warm r19 q1_status_502 12.0 ms ok=true got=127954 want=127954
+2026/12/18 23:19:03 es warm r20 q3_hour_count 9.6 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:03 es warm r20 q5_top_uris 134.5 ms ok=true top=/:5458548
+2026/12/18 23:19:03 es warm r20 q2_fulltext 9.8 ms ok=true got=224914 want=224914
+2026/12/18 23:19:04 es warm r20 q4_top_status 1596.6 ms ok=true top=200:19892746
+2026/12/18 23:19:04 es warm r20 q1_status_502 8.9 ms ok=true got=127954 want=127954
+2026/12/18 23:19:04 es warm r20 q8_checkout_tail 46.0 ms ok=true docs=100
+2026/12/18 23:19:04 es warm r20 q7_request_id 10.9 ms ok=true docs=1
+2026/12/18 23:19:04 es warm r20 q6_regex 11.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:04 es warm r21 q8_checkout_tail 39.0 ms ok=true docs=100
+2026/12/18 23:19:04 es warm r21 q7_request_id 10.1 ms ok=true docs=1
+2026/12/18 23:19:06 es warm r21 q4_top_status 1537.9 ms ok=true top=200:19892746
+2026/12/18 23:19:06 es warm r21 q6_regex 12.6 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:06 es warm r21 q2_fulltext 7.5 ms ok=true got=224914 want=224914
+2026/12/18 23:19:06 es warm r21 q3_hour_count 7.0 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:06 es warm r21 q1_status_502 10.3 ms ok=true got=127954 want=127954
+2026/12/18 23:19:06 es warm r21 q5_top_uris 101.3 ms ok=true top=/:5458548
+2026/12/18 23:19:06 es warm r22 q5_top_uris 101.3 ms ok=true top=/:5458548
+2026/12/18 23:19:08 es warm r22 q4_top_status 1434.4 ms ok=true top=200:19892746
+2026/12/18 23:19:08 es warm r22 q1_status_502 13.0 ms ok=true got=127954 want=127954
+2026/12/18 23:19:08 es warm r22 q6_regex 13.2 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:08 es warm r22 q8_checkout_tail 46.1 ms ok=true docs=100
+2026/12/18 23:19:08 es warm r22 q3_hour_count 8.1 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:08 es warm r22 q7_request_id 10.2 ms ok=true docs=1
+2026/12/18 23:19:08 es warm r22 q2_fulltext 7.3 ms ok=true got=224914 want=224914
+2026/12/18 23:19:08 es warm r23 q2_fulltext 7.5 ms ok=true got=224914 want=224914
+2026/12/18 23:19:08 es warm r23 q8_checkout_tail 42.7 ms ok=true docs=100
+2026/12/18 23:19:08 es warm r23 q6_regex 11.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:10 es warm r23 q4_top_status 1737.4 ms ok=true top=200:19892746
+2026/12/18 23:19:10 es warm r23 q5_top_uris 122.5 ms ok=true top=/:5458548
+2026/12/18 23:19:10 es warm r23 q1_status_502 9.5 ms ok=true got=127954 want=127954
+2026/12/18 23:19:10 es warm r23 q3_hour_count 7.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:10 es warm r23 q7_request_id 11.5 ms ok=true docs=1
+2026/12/18 23:19:10 es warm r24 q6_regex 13.0 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:10 es warm r24 q7_request_id 12.2 ms ok=true docs=1
+2026/12/18 23:19:10 es warm r24 q1_status_502 8.9 ms ok=true got=127954 want=127954
+2026/12/18 23:19:10 es warm r24 q8_checkout_tail 52.9 ms ok=true docs=100
+2026/12/18 23:19:10 es warm r24 q5_top_uris 109.6 ms ok=true top=/:5458548
+2026/12/18 23:19:11 es warm r24 q4_top_status 1457.9 ms ok=true top=200:19892746
+2026/12/18 23:19:11 es warm r24 q3_hour_count 7.3 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:11 es warm r24 q2_fulltext 9.2 ms ok=true got=224914 want=224914
+2026/12/18 23:19:13 es warm r25 q4_top_status 1572.8 ms ok=true top=200:19892746
+2026/12/18 23:19:13 es warm r25 q5_top_uris 120.8 ms ok=true top=/:5458548
+2026/12/18 23:19:13 es warm r25 q7_request_id 10.5 ms ok=true docs=1
+2026/12/18 23:19:13 es warm r25 q8_checkout_tail 49.7 ms ok=true docs=100
+2026/12/18 23:19:13 es warm r25 q6_regex 14.0 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:13 es warm r25 q3_hour_count 7.0 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:13 es warm r25 q1_status_502 9.0 ms ok=true got=127954 want=127954
+2026/12/18 23:19:13 es warm r25 q2_fulltext 7.6 ms ok=true got=224914 want=224914
+2026/12/18 23:19:13 es warm r26 q6_regex 11.2 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:13 es warm r26 q3_hour_count 6.9 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:13 es warm r26 q8_checkout_tail 41.5 ms ok=true docs=100
+2026/12/18 23:19:15 es warm r26 q4_top_status 1644.7 ms ok=true top=200:19892746
+2026/12/18 23:19:15 es warm r26 q1_status_502 7.9 ms ok=true got=127954 want=127954
+2026/12/18 23:19:15 es warm r26 q5_top_uris 123.7 ms ok=true top=/:5458548
+2026/12/18 23:19:15 es warm r26 q2_fulltext 6.4 ms ok=true got=224914 want=224914
+2026/12/18 23:19:15 es warm r26 q7_request_id 8.2 ms ok=true docs=1
+2026/12/18 23:19:16 es warm r27 q4_top_status 1433.6 ms ok=true top=200:19892746
+2026/12/18 23:19:16 es warm r27 q3_hour_count 6.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:16 es warm r27 q8_checkout_tail 36.7 ms ok=true docs=100
+2026/12/18 23:19:16 es warm r27 q1_status_502 8.0 ms ok=true got=127954 want=127954
+2026/12/18 23:19:16 es warm r27 q7_request_id 9.3 ms ok=true docs=1
+2026/12/18 23:19:16 es warm r27 q6_regex 14.0 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:17 es warm r27 q5_top_uris 102.9 ms ok=true top=/:5458548
+2026/12/18 23:19:17 es warm r27 q2_fulltext 6.5 ms ok=true got=224914 want=224914
+2026/12/18 23:19:17 es warm r28 q1_status_502 7.7 ms ok=true got=127954 want=127954
+2026/12/18 23:19:17 es warm r28 q6_regex 10.5 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:17 es warm r28 q3_hour_count 6.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:17 es warm r28 q5_top_uris 104.3 ms ok=true top=/:5458548
+2026/12/18 23:19:17 es warm r28 q2_fulltext 7.0 ms ok=true got=224914 want=224914
+2026/12/18 23:19:17 es warm r28 q8_checkout_tail 40.3 ms ok=true docs=100
+2026/12/18 23:19:18 es warm r28 q4_top_status 1419.8 ms ok=true top=200:19892746
+2026/12/18 23:19:18 es warm r28 q7_request_id 14.4 ms ok=true docs=1
+2026/12/18 23:19:18 es warm r29 q8_checkout_tail 39.8 ms ok=true docs=100
+2026/12/18 23:19:18 es warm r29 q7_request_id 9.5 ms ok=true docs=1
+2026/12/18 23:19:18 es warm r29 q1_status_502 7.6 ms ok=true got=127954 want=127954
+2026/12/18 23:19:18 es warm r29 q3_hour_count 6.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:19:18 es warm r29 q5_top_uris 110.7 ms ok=true top=/:5458548
+2026/12/18 23:19:18 es warm r29 q6_regex 10.7 ms ok=true got=1275116 want=1275116
+2026/12/18 23:19:20 es warm r29 q4_top_status 1499.7 ms ok=true top=200:19892746
+2026/12/18 23:19:20 es warm r29 q2_fulltext 7.8 ms ok=true got=224914 want=224914

@@ -1,0 +1,124 @@
+{
+  "access_lines": 25501590,
+  "answers": {
+    "q1_status_502": {
+      "count": 127954
+    },
+    "q2_fulltext": {
+      "count": 224914
+    },
+    "q3_hour_count": {
+      "count": 1991462
+    },
+    "q4_top_status": [
+      {
+        "key": "200",
+        "count": 19892746
+      },
+      {
+        "key": "404",
+        "count": 1020617
+      },
+      {
+        "key": "304",
+        "count": 1019214
+      },
+      {
+        "key": "201",
+        "count": 764834
+      },
+      {
+        "key": "400",
+        "count": 509425
+      },
+      {
+        "key": "204",
+        "count": 509289
+      },
+      {
+        "key": "401",
+        "count": 382807
+      },
+      {
+        "key": "301",
+        "count": 382487
+      },
+      {
+        "key": "403",
+        "count": 203999
+      },
+      {
+        "key": "500",
+        "count": 203625
+      }
+    ],
+    "q5_top_uris": [
+      {
+        "key": "/",
+        "count": 5458548
+      },
+      {
+        "key": "/products",
+        "count": 2545222
+      },
+      {
+        "key": "/cart",
+        "count": 1627527
+      },
+      {
+        "key": "/checkout",
+        "count": 1185207
+      },
+      {
+        "key": "/login",
+        "count": 927733
+      },
+      {
+        "key": "/logout",
+        "count": 760314
+      },
+      {
+        "key": "/search",
+        "count": 641262
+      },
+      {
+        "key": "/account",
+        "count": 553558
+      },
+      {
+        "key": "/api/v1/products",
+        "count": 486473
+      },
+      {
+        "key": "/api/v1/cart",
+        "count": 432976
+      }
+    ],
+    "q6_regex": {
+      "count": 1275116
+    },
+    "q7_request_id": {
+      "count": 1
+    },
+    "q8_checkout_tail": {
+      "count": 100,
+      "newest_ms": 1797551999964,
+      "oldest_ms": 1797551997287
+    }
+  },
+  "app_lines": 4498410,
+  "dataset_sha256": "21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953",
+  "distinct_uris": 330,
+  "generator": "cmd/gen v1",
+  "lines": 30000000,
+  "params": {
+    "hour_end": "2026-12-17T15:00:00Z",
+    "hour_start": "2026-12-17T14:00:00Z",
+    "request_id": "c567f67ea16b56581d5886f4cb77b691",
+    "tail_start": "2026-12-17T23:45:00Z"
+  },
+  "raw_bytes": 12254127416,
+  "seed": 20261222,
+  "window_end": "2026-12-18T00:00:00Z",
+  "window_start": "2026-12-17T00:00:00Z"
+}

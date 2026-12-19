@@ -1,0 +1,111 @@
+2026/12/18 22:42:00 30000 lines, 3000 lines/s, retries 0
+2026/12/18 22:42:10 170000 lines, 8497 lines/s, retries 0
+2026/12/18 22:42:20 390000 lines, 13000 lines/s, retries 0
+2026/12/18 22:42:30 700000 lines, 17500 lines/s, retries 0
+2026/12/18 22:42:40 1050000 lines, 21000 lines/s, retries 0
+2026/12/18 22:42:50 1550000 lines, 25833 lines/s, retries 0
+2026/12/18 22:43:00 1800000 lines, 25712 lines/s, retries 0
+2026/12/18 22:43:10 2140000 lines, 26750 lines/s, retries 0
+2026/12/18 22:43:20 2680000 lines, 29778 lines/s, retries 0
+2026/12/18 22:43:30 3190000 lines, 31900 lines/s, retries 0
+2026/12/18 22:43:40 3640000 lines, 33091 lines/s, retries 0
+2026/12/18 22:43:50 4070000 lines, 33916 lines/s, retries 0
+2026/12/18 22:44:00 4380000 lines, 33692 lines/s, retries 0
+2026/12/18 22:44:10 4710000 lines, 33643 lines/s, retries 0
+2026/12/18 22:44:20 5070000 lines, 33800 lines/s, retries 0
+2026/12/18 22:44:30 5560000 lines, 34750 lines/s, retries 0
+2026/12/18 22:44:40 6100000 lines, 35882 lines/s, retries 0
+2026/12/18 22:44:50 6530000 lines, 36278 lines/s, retries 0
+2026/12/18 22:45:00 6820000 lines, 35895 lines/s, retries 0
+2026/12/18 22:45:10 7150000 lines, 35750 lines/s, retries 0
+2026/12/18 22:45:20 7470000 lines, 35571 lines/s, retries 0
+2026/12/18 22:45:30 7860000 lines, 35727 lines/s, retries 0
+2026/12/18 22:45:40 8360000 lines, 36348 lines/s, retries 0
+2026/12/18 22:45:50 8810000 lines, 36708 lines/s, retries 0
+2026/12/18 22:46:00 9080000 lines, 36320 lines/s, retries 0
+2026/12/18 22:46:10 9310000 lines, 35808 lines/s, retries 0
+2026/12/18 22:46:20 9680000 lines, 35852 lines/s, retries 0
+2026/12/18 22:46:30 10130000 lines, 36177 lines/s, retries 0
+2026/12/18 22:46:40 10540000 lines, 36345 lines/s, retries 0
+2026/12/18 22:46:50 10920000 lines, 36400 lines/s, retries 0
+2026/12/18 22:47:00 11150000 lines, 35968 lines/s, retries 0
+2026/12/18 22:47:10 11440000 lines, 35750 lines/s, retries 0
+2026/12/18 22:47:20 11820000 lines, 35818 lines/s, retries 0
+2026/12/18 22:47:30 12150000 lines, 35735 lines/s, retries 0
+2026/12/18 22:47:40 12380000 lines, 35371 lines/s, retries 0
+2026/12/18 22:47:50 12720000 lines, 35333 lines/s, retries 0
+2026/12/18 22:48:00 13040000 lines, 35243 lines/s, retries 0
+2026/12/18 22:48:10 13310000 lines, 35026 lines/s, retries 0
+2026/12/18 22:48:20 13540000 lines, 34718 lines/s, retries 0
+2026/12/18 22:48:30 13610000 lines, 34025 lines/s, retries 0
+2026/12/18 22:48:40 13940000 lines, 34000 lines/s, retries 0
+2026/12/18 22:48:50 14400000 lines, 34286 lines/s, retries 0
+2026/12/18 22:49:00 14700000 lines, 34186 lines/s, retries 0
+2026/12/18 22:49:10 14940000 lines, 33954 lines/s, retries 0
+2026/12/18 22:49:20 15330000 lines, 34067 lines/s, retries 0
+2026/12/18 22:49:30 15770000 lines, 34283 lines/s, retries 0
+2026/12/18 22:49:40 16220000 lines, 34511 lines/s, retries 0
+2026/12/18 22:49:50 16600000 lines, 34583 lines/s, retries 0
+2026/12/18 22:50:00 16850000 lines, 34388 lines/s, retries 0
+2026/12/18 22:50:10 17050000 lines, 34100 lines/s, retries 0
+2026/12/18 22:50:20 17330000 lines, 33980 lines/s, retries 0
+2026/12/18 22:50:30 17570000 lines, 33788 lines/s, retries 0
+2026/12/18 22:50:40 17850000 lines, 33679 lines/s, retries 0
+2026/12/18 22:50:50 18160000 lines, 33630 lines/s, retries 0
+2026/12/18 22:51:00 18520000 lines, 33673 lines/s, retries 0
+2026/12/18 22:51:10 18850000 lines, 33661 lines/s, retries 0
+2026/12/18 22:51:20 19170000 lines, 33632 lines/s, retries 0
+2026/12/18 22:51:30 19500000 lines, 33621 lines/s, retries 0
+2026/12/18 22:51:40 19840000 lines, 33627 lines/s, retries 0
+2026/12/18 22:51:50 20090000 lines, 33483 lines/s, retries 0
+2026/12/18 22:52:00 20340000 lines, 33344 lines/s, retries 0
+2026/12/18 22:52:10 20600000 lines, 33226 lines/s, retries 0
+2026/12/18 22:52:20 20910000 lines, 33190 lines/s, retries 0
+2026/12/18 22:52:30 21240000 lines, 33187 lines/s, retries 0
+2026/12/18 22:52:40 21300000 lines, 32769 lines/s, retries 0
+2026/12/18 22:52:50 21710000 lines, 32894 lines/s, retries 0
+2026/12/18 22:53:00 22020000 lines, 32866 lines/s, retries 0
+2026/12/18 22:53:10 22160000 lines, 32588 lines/s, retries 0
+2026/12/18 22:53:20 22480000 lines, 32580 lines/s, retries 0
+2026/12/18 22:53:30 22840000 lines, 32629 lines/s, retries 0
+2026/12/18 22:53:40 23190000 lines, 32662 lines/s, retries 0
+2026/12/18 22:53:50 23550000 lines, 32708 lines/s, retries 0
+2026/12/18 22:54:00 24010000 lines, 32890 lines/s, retries 0
+2026/12/18 22:54:10 24130000 lines, 32608 lines/s, retries 0
+2026/12/18 22:54:20 24340000 lines, 32453 lines/s, retries 0
+2026/12/18 22:54:30 24650000 lines, 32434 lines/s, retries 0
+2026/12/18 22:54:40 25020000 lines, 32493 lines/s, retries 0
+2026/12/18 22:54:50 25380000 lines, 32538 lines/s, retries 0
+2026/12/18 22:55:00 25810000 lines, 32671 lines/s, retries 0
+2026/12/18 22:55:10 26190000 lines, 32737 lines/s, retries 0
+2026/12/18 22:55:20 26630000 lines, 32877 lines/s, retries 0
+2026/12/18 22:55:30 27060000 lines, 33000 lines/s, retries 0
+2026/12/18 22:55:40 27540000 lines, 33181 lines/s, retries 0
+2026/12/18 22:55:50 27560000 lines, 32809 lines/s, retries 0
+2026/12/18 22:56:00 27720000 lines, 32612 lines/s, retries 0
+2026/12/18 22:56:10 28010000 lines, 32570 lines/s, retries 0
+2026/12/18 22:56:20 28350000 lines, 32586 lines/s, retries 0
+2026/12/18 22:56:30 28690000 lines, 32602 lines/s, retries 0
+2026/12/18 22:56:40 29100000 lines, 32697 lines/s, retries 0
+2026/12/18 22:56:50 29530000 lines, 32811 lines/s, retries 0
+2026/12/18 22:57:00 29900000 lines, 32857 lines/s, retries 0
+{
+  "batch_lines": 10000,
+  "batch_ms_max": 116418.987,
+  "batch_ms_p50": 1862.167,
+  "batch_ms_p95": 3530.767,
+  "batches": 3000,
+  "code_stamp": "0b6b44f839cca9f8",
+  "dataset_sha256": "21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953",
+  "engine": "es",
+  "failed_docs": 0,
+  "finished_unix": 1797634623,
+  "lines": 30000000,
+  "lines_per_sec": 32862.88939217692,
+  "raw_bytes": 12254127416,
+  "raw_mb_per_sec": 13.42353446232169,
+  "retries": 0,
+  "seconds": 912.883819861,
+  "started_unix": 1797633710,
+  "workers": 8
+}

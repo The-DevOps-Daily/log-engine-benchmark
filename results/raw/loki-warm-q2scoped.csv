@@ -1,0 +1,34 @@
+# engine=loki phase=warm dataset_sha256=21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953 code_stamp=0b6b44f839cca9f8 started=2026-12-19T02:00:40Z
+engine,phase,round,query,ms,engine_ms,ok,http,reset_ms,detail
+loki,warmup,0,q2_fulltext,3060.73,3055.59,true,200,NaN,got=224914 want=224914
+loki,warmup,1,q2_fulltext,3001.07,2998.36,true,200,NaN,got=224914 want=224914
+loki,warm,0,q2_fulltext,3169.47,3166.67,true,200,NaN,got=224914 want=224914
+loki,warm,1,q2_fulltext,3017.12,3011.28,true,200,NaN,got=224914 want=224914
+loki,warm,2,q2_fulltext,3039.91,3037.49,true,200,NaN,got=224914 want=224914
+loki,warm,3,q2_fulltext,3053.56,3051.27,true,200,NaN,got=224914 want=224914
+loki,warm,4,q2_fulltext,3074.80,3072.12,true,200,NaN,got=224914 want=224914
+loki,warm,5,q2_fulltext,3155.44,3149.08,true,200,NaN,got=224914 want=224914
+loki,warm,6,q2_fulltext,3172.42,3169.11,true,200,NaN,got=224914 want=224914
+loki,warm,7,q2_fulltext,3173.76,3170.67,true,200,NaN,got=224914 want=224914
+loki,warm,8,q2_fulltext,3128.78,3124.61,true,200,NaN,got=224914 want=224914
+loki,warm,9,q2_fulltext,3065.16,3062.01,true,200,NaN,got=224914 want=224914
+loki,warm,10,q2_fulltext,3330.54,3327.60,true,200,NaN,got=224914 want=224914
+loki,warm,11,q2_fulltext,3511.37,3507.97,true,200,NaN,got=224914 want=224914
+loki,warm,12,q2_fulltext,3270.29,3267.14,true,200,NaN,got=224914 want=224914
+loki,warm,13,q2_fulltext,2968.49,2965.03,true,200,NaN,got=224914 want=224914
+loki,warm,14,q2_fulltext,2814.18,2791.67,true,200,NaN,got=224914 want=224914
+loki,warm,15,q2_fulltext,3307.30,3302.70,true,200,NaN,got=224914 want=224914
+loki,warm,16,q2_fulltext,2935.90,2932.88,true,200,NaN,got=224914 want=224914
+loki,warm,17,q2_fulltext,3144.02,3140.51,true,200,NaN,got=224914 want=224914
+loki,warm,18,q2_fulltext,3246.20,3243.21,true,200,NaN,got=224914 want=224914
+loki,warm,19,q2_fulltext,3150.01,3147.36,true,200,NaN,got=224914 want=224914
+loki,warm,20,q2_fulltext,3046.84,3041.58,true,200,NaN,got=224914 want=224914
+loki,warm,21,q2_fulltext,2814.21,2810.71,true,200,NaN,got=224914 want=224914
+loki,warm,22,q2_fulltext,2820.59,2817.74,true,200,NaN,got=224914 want=224914
+loki,warm,23,q2_fulltext,3080.36,3077.42,true,200,NaN,got=224914 want=224914
+loki,warm,24,q2_fulltext,3481.84,3471.90,true,200,NaN,got=224914 want=224914
+loki,warm,25,q2_fulltext,3398.60,3392.39,true,200,NaN,got=224914 want=224914
+loki,warm,26,q2_fulltext,3225.30,3222.15,true,200,NaN,got=224914 want=224914
+loki,warm,27,q2_fulltext,3167.87,3164.89,true,200,NaN,got=224914 want=224914
+loki,warm,28,q2_fulltext,3344.70,3341.43,true,200,NaN,got=224914 want=224914
+loki,warm,29,q2_fulltext,3282.03,3275.40,true,200,NaN,got=224914 want=224914

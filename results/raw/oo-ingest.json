@@ -1,0 +1,20 @@
+{
+  "batch_lines": 10000,
+  "batch_ms_max": 2967.113,
+  "batch_ms_p50": 323.314,
+  "batch_ms_p95": 696.653,
+  "batches": 3000,
+  "code_stamp": "0b6b44f839cca9f8",
+  "dataset_sha256": "21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953",
+  "engine": "oo",
+  "failed_docs": 0,
+  "finished_unix": 1797635139,
+  "lines": 30000000,
+  "lines_per_sec": 219306.59208627505,
+  "raw_bytes": 12254127416,
+  "raw_mb_per_sec": 89.58036408646504,
+  "retries": 0,
+  "seconds": 136.794793602,
+  "started_unix": 1797635002,
+  "workers": 8
+}

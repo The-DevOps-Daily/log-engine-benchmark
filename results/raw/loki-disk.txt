@@ -1,0 +1,24 @@
+# du -sb /data/loki and children after settle
+1998429596	/data/loki
+1998402699	/data/loki/chunks
+0	/data/loki/compactor
+0	/data/loki/rules
+26897	/data/loki/tsdb-shipper-active
+0	/data/loki/tsdb-shipper-cache
+0	/data/loki/wal
+{"version":"3.7.11","revision":"56f8c86a","branch":"release-3.7.x","buildUser":"root@buildkitsandbox","buildDate":"2026-11-27T13:38:50Z","goVersion":""}
+
+cache_results: false
+chunk_encoding: gzip
+chunk_idle_period: 30m0s
+chunk_target_size: 1572864
+grpc_server_max_concurrent_streams: 0
+grpc_server_max_concurrent_streams: 100
+max_chunk_age: 1h0m0s
+max_chunk_age: 2h0m0s
+max_concurrent: 4
+max_concurrent_tail_requests: 10
+max_concurrent_writes: 3
+query_ingesters_within: 3h0m0s
+split_queries_by_interval: 1h
+grafana/loki:3.7.11 sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e

@@ -1,0 +1,8 @@
+2026/12/18 23:17:46 es warm r0 q8_checkout_tail 838.0 ms ok=true docs=100
+2026/12/18 23:17:46 es warm r0 q2_fulltext 121.1 ms ok=true got=224914 want=224914
+2026/12/18 23:17:46 es warm r0 q1_status_502 96.8 ms ok=true got=127954 want=127954
+2026/12/18 23:17:46 es warm r0 q3_hour_count 66.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:17:47 es warm r0 q6_regex 329.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:17:47 es warm r0 q7_request_id 79.9 ms ok=true docs=1
+2026/12/18 23:17:47 es warm r0 q5_top_uris 615.9 ms ok=true top=/:5458548
+2026/12/18 23:17:49 es warm r0 q4_top_status 1986.1 ms ok=true top=200:19892746

@@ -1,0 +1,256 @@
+2026/12/18 23:33:20 loki warmup r0 q2_fulltext 19537.7 ms ok=true got=224914 want=224914
+2026/12/18 23:33:38 loki warmup r0 q7_request_id 17683.2 ms ok=true docs=1
+2026/12/18 23:34:14 loki warmup r0 q4_top_status 36277.1 ms ok=true top=200:19892746
+2026/12/18 23:34:14 loki warmup r0 q8_checkout_tail 31.6 ms ok=true docs=100
+2026/12/18 23:34:51 loki warmup r0 q5_top_uris 36706.0 ms ok=true top=/:5458548
+2026/12/18 23:34:53 loki warmup r0 q3_hour_count 2078.7 ms ok=true got=1991462 want=1991462
+2026/12/18 23:35:13 loki warmup r0 q6_regex 20603.4 ms ok=true got=1275116 want=1275116
+2026/12/18 23:35:32 loki warmup r0 q1_status_502 19194.9 ms ok=true got=127954 want=127954
+2026/12/18 23:35:50 loki warmup r1 q7_request_id 17082.4 ms ok=true docs=1
+2026/12/18 23:36:09 loki warmup r1 q6_regex 19268.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:36:30 loki warmup r1 q2_fulltext 20985.8 ms ok=true got=224914 want=224914
+2026/12/18 23:36:48 loki warmup r1 q1_status_502 18615.4 ms ok=true got=127954 want=127954
+2026/12/18 23:36:48 loki warmup r1 q8_checkout_tail 36.0 ms ok=true docs=100
+2026/12/18 23:37:32 loki warmup r1 q5_top_uris 43780.3 ms ok=true top=/:5458548
+2026/12/18 23:37:34 loki warmup r1 q3_hour_count 2058.0 ms ok=true got=1991462 want=1991462
+2026/12/18 23:38:13 loki warmup r1 q4_top_status 38685.1 ms ok=true top=200:19892746
+2026/12/18 23:38:34 loki warm r0 q6_regex 20767.9 ms ok=true got=1275116 want=1275116
+2026/12/18 23:38:53 loki warm r0 q1_status_502 19672.8 ms ok=true got=127954 want=127954
+2026/12/18 23:39:13 loki warm r0 q2_fulltext 20064.2 ms ok=true got=224914 want=224914
+2026/12/18 23:39:50 loki warm r0 q4_top_status 36452.6 ms ok=true top=200:19892746
+2026/12/18 23:39:50 loki warm r0 q8_checkout_tail 35.3 ms ok=true docs=100
+2026/12/18 23:40:32 loki warm r0 q5_top_uris 41652.1 ms ok=true top=/:5458548
+2026/12/18 23:40:49 loki warm r0 q7_request_id 17862.9 ms ok=true docs=1
+2026/12/18 23:40:51 loki warm r0 q3_hour_count 1876.6 ms ok=true got=1991462 want=1991462
+2026/12/18 23:40:53 loki warm r1 q3_hour_count 1834.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:41:11 loki warm r1 q7_request_id 17936.5 ms ok=true docs=1
+2026/12/18 23:41:31 loki warm r1 q2_fulltext 19440.8 ms ok=true got=224914 want=224914
+2026/12/18 23:42:09 loki warm r1 q5_top_uris 38137.1 ms ok=true top=/:5458548
+2026/12/18 23:42:29 loki warm r1 q6_regex 19887.8 ms ok=true got=1275116 want=1275116
+2026/12/18 23:43:04 loki warm r1 q4_top_status 35725.5 ms ok=true top=200:19892746
+2026/12/18 23:43:04 loki warm r1 q8_checkout_tail 37.9 ms ok=true docs=100
+2026/12/18 23:43:24 loki warm r1 q1_status_502 19871.3 ms ok=true got=127954 want=127954
+2026/12/18 23:43:26 loki warm r2 q3_hour_count 1992.0 ms ok=true got=1991462 want=1991462
+2026/12/18 23:44:03 loki warm r2 q5_top_uris 37080.0 ms ok=true top=/:5458548
+2026/12/18 23:44:23 loki warm r2 q6_regex 19775.8 ms ok=true got=1275116 want=1275116
+2026/12/18 23:45:05 loki warm r2 q4_top_status 41851.4 ms ok=true top=200:19892746
+2026/12/18 23:45:26 loki warm r2 q7_request_id 20939.3 ms ok=true docs=1
+2026/12/18 23:45:26 loki warm r2 q8_checkout_tail 35.3 ms ok=true docs=100
+2026/12/18 23:45:45 loki warm r2 q1_status_502 18952.7 ms ok=true got=127954 want=127954
+2026/12/18 23:46:05 loki warm r2 q2_fulltext 20013.8 ms ok=true got=224914 want=224914
+2026/12/18 23:46:24 loki warm r3 q1_status_502 18714.4 ms ok=true got=127954 want=127954
+2026/12/18 23:46:27 loki warm r3 q3_hour_count 3511.5 ms ok=true got=1991462 want=1991462
+2026/12/18 23:46:27 loki warm r3 q8_checkout_tail 33.2 ms ok=true docs=100
+2026/12/18 23:46:45 loki warm r3 q7_request_id 17813.5 ms ok=true docs=1
+2026/12/18 23:47:04 loki warm r3 q6_regex 19190.8 ms ok=true got=1275116 want=1275116
+2026/12/18 23:47:39 loki warm r3 q4_top_status 35227.1 ms ok=true top=200:19892746
+2026/12/18 23:48:18 loki warm r3 q5_top_uris 38979.6 ms ok=true top=/:5458548
+2026/12/18 23:48:38 loki warm r3 q2_fulltext 19478.2 ms ok=true got=224914 want=224914
+2026/12/18 23:48:38 loki warm r4 q8_checkout_tail 34.3 ms ok=true docs=100
+2026/12/18 23:48:57 loki warm r4 q1_status_502 19404.4 ms ok=true got=127954 want=127954
+2026/12/18 23:49:34 loki warm r4 q4_top_status 36384.8 ms ok=true top=200:19892746
+2026/12/18 23:49:51 loki warm r4 q7_request_id 17324.9 ms ok=true docs=1
+2026/12/18 23:49:55 loki warm r4 q3_hour_count 3908.2 ms ok=true got=1991462 want=1991462
+2026/12/18 23:50:18 loki warm r4 q2_fulltext 23254.9 ms ok=true got=224914 want=224914
+2026/12/18 23:50:59 loki warm r4 q5_top_uris 41008.1 ms ok=true top=/:5458548
+2026/12/18 23:51:18 loki warm r4 q6_regex 19001.4 ms ok=true got=1275116 want=1275116
+2026/12/18 23:51:37 loki warm r5 q6_regex 19029.3 ms ok=true got=1275116 want=1275116
+2026/12/18 23:51:55 loki warm r5 q1_status_502 18002.6 ms ok=true got=127954 want=127954
+2026/12/18 23:52:14 loki warm r5 q7_request_id 18358.6 ms ok=true docs=1
+2026/12/18 23:52:34 loki warm r5 q2_fulltext 20016.9 ms ok=true got=224914 want=224914
+2026/12/18 23:52:34 loki warm r5 q8_checkout_tail 35.6 ms ok=true docs=100
+2026/12/18 23:52:37 loki warm r5 q3_hour_count 3722.4 ms ok=true got=1991462 want=1991462
+2026/12/18 23:53:14 loki warm r5 q4_top_status 37038.4 ms ok=true top=200:19892746
+2026/12/18 23:53:51 loki warm r5 q5_top_uris 36147.2 ms ok=true top=/:5458548
+2026/12/18 23:54:09 loki warm r6 q6_regex 18256.1 ms ok=true got=1275116 want=1275116
+2026/12/18 23:54:27 loki warm r6 q7_request_id 17870.4 ms ok=true docs=1
+2026/12/18 23:54:45 loki warm r6 q1_status_502 18129.8 ms ok=true got=127954 want=127954
+2026/12/18 23:55:05 loki warm r6 q2_fulltext 20207.4 ms ok=true got=224914 want=224914
+2026/12/18 23:55:44 loki warm r6 q4_top_status 38649.8 ms ok=true top=200:19892746
+2026/12/18 23:55:49 loki warm r6 q3_hour_count 5137.1 ms ok=true got=1991462 want=1991462
+2026/12/18 23:56:27 loki warm r6 q5_top_uris 38542.7 ms ok=true top=/:5458548
+2026/12/18 23:56:27 loki warm r6 q8_checkout_tail 33.7 ms ok=true docs=100
+2026/12/18 23:56:45 loki warm r7 q1_status_502 17764.8 ms ok=true got=127954 want=127954
+2026/12/18 23:57:04 loki warm r7 q6_regex 18988.6 ms ok=true got=1275116 want=1275116
+2026/12/18 23:57:24 loki warm r7 q2_fulltext 19898.9 ms ok=true got=224914 want=224914
+2026/12/18 23:57:28 loki warm r7 q3_hour_count 3890.3 ms ok=true got=1991462 want=1991462
+2026/12/18 23:58:04 loki warm r7 q5_top_uris 36183.8 ms ok=true top=/:5458548
+2026/12/18 23:58:04 loki warm r7 q8_checkout_tail 34.8 ms ok=true docs=100
+2026/12/18 23:58:23 loki warm r7 q7_request_id 18562.8 ms ok=true docs=1
+2026/12/18 23:58:57 loki warm r7 q4_top_status 34763.6 ms ok=true top=200:19892746
+2026/12/18 23:59:34 loki warm r8 q4_top_status 36483.7 ms ok=true top=200:19892746
+2026/12/19 00:00:19 loki warm r8 q5_top_uris 44597.5 ms ok=true top=/:5458548
+2026/12/19 00:00:43 loki warm r8 q6_regex 24423.4 ms ok=true got=1275116 want=1275116
+2026/12/19 00:00:43 loki warm r8 q8_checkout_tail 40.5 ms ok=true docs=100
+2026/12/19 00:01:03 loki warm r8 q7_request_id 20254.2 ms ok=true docs=1
+2026/12/19 00:01:08 loki warm r8 q3_hour_count 4785.6 ms ok=true got=1991462 want=1991462
+2026/12/19 00:01:30 loki warm r8 q2_fulltext 22048.1 ms ok=true got=224914 want=224914
+2026/12/19 00:01:50 loki warm r8 q1_status_502 19698.5 ms ok=true got=127954 want=127954
+2026/12/19 00:02:30 loki warm r9 q4_top_status 40544.3 ms ok=true top=200:19892746
+2026/12/19 00:02:30 loki warm r9 q8_checkout_tail 54.5 ms ok=true docs=100
+2026/12/19 00:02:50 loki warm r9 q1_status_502 19751.2 ms ok=true got=127954 want=127954
+2026/12/19 00:02:57 loki warm r9 q3_hour_count 7237.6 ms ok=true got=1991462 want=1991462
+2026/12/19 00:03:19 loki warm r9 q2_fulltext 21781.7 ms ok=true got=224914 want=224914
+2026/12/19 00:03:37 loki warm r9 q7_request_id 18210.0 ms ok=true docs=1
+2026/12/19 00:03:56 loki warm r9 q6_regex 18444.9 ms ok=true got=1275116 want=1275116
+2026/12/19 00:04:35 loki warm r9 q5_top_uris 38946.4 ms ok=true top=/:5458548
+2026/12/19 00:04:53 loki warm r10 q1_status_502 18640.5 ms ok=true got=127954 want=127954
+2026/12/19 00:05:16 loki warm r10 q6_regex 22277.1 ms ok=true got=1275116 want=1275116
+2026/12/19 00:05:37 loki warm r10 q2_fulltext 20894.8 ms ok=true got=224914 want=224914
+2026/12/19 00:05:44 loki warm r10 q3_hour_count 7858.7 ms ok=true got=1991462 want=1991462
+2026/12/19 00:06:26 loki warm r10 q5_top_uris 41915.5 ms ok=true top=/:5458548
+2026/12/19 00:06:46 loki warm r10 q7_request_id 19199.9 ms ok=true docs=1
+2026/12/19 00:07:26 loki warm r10 q4_top_status 40891.6 ms ok=true top=200:19892746
+2026/12/19 00:07:26 loki warm r10 q8_checkout_tail 38.0 ms ok=true docs=100
+2026/12/19 00:08:07 loki warm r11 q5_top_uris 40957.6 ms ok=true top=/:5458548
+2026/12/19 00:08:07 loki warm r11 q8_checkout_tail 42.4 ms ok=true docs=100
+2026/12/19 00:08:45 loki warm r11 q4_top_status 37724.0 ms ok=true top=200:19892746
+2026/12/19 00:09:06 loki warm r11 q6_regex 20671.6 ms ok=true got=1275116 want=1275116
+2026/12/19 00:09:25 loki warm r11 q7_request_id 19654.0 ms ok=true docs=1
+2026/12/19 00:09:46 loki warm r11 q2_fulltext 20785.3 ms ok=true got=224914 want=224914
+2026/12/19 00:09:53 loki warm r11 q3_hour_count 7081.9 ms ok=true got=1991462 want=1991462
+2026/12/19 00:10:16 loki warm r11 q1_status_502 22630.7 ms ok=true got=127954 want=127954
+2026/12/19 00:10:37 loki warm r12 q1_status_502 20577.1 ms ok=true got=127954 want=127954
+2026/12/19 00:11:17 loki warm r12 q5_top_uris 40673.8 ms ok=true top=/:5458548
+2026/12/19 00:11:17 loki warm r12 q8_checkout_tail 40.4 ms ok=true docs=100
+2026/12/19 00:11:36 loki warm r12 q6_regex 18753.0 ms ok=true got=1275116 want=1275116
+2026/12/19 00:12:13 loki warm r12 q4_top_status 37435.6 ms ok=true top=200:19892746
+2026/12/19 00:12:32 loki warm r12 q7_request_id 18840.4 ms ok=true docs=1
+2026/12/19 00:12:39 loki warm r12 q3_hour_count 6639.5 ms ok=true got=1991462 want=1991462
+2026/12/19 00:13:00 loki warm r12 q2_fulltext 20813.6 ms ok=true got=224914 want=224914
+2026/12/19 00:13:39 loki warm r13 q5_top_uris 39503.2 ms ok=true top=/:5458548
+2026/12/19 00:14:21 loki warm r13 q4_top_status 41776.5 ms ok=true top=200:19892746
+2026/12/19 00:14:29 loki warm r13 q3_hour_count 7492.4 ms ok=true got=1991462 want=1991462
+2026/12/19 00:14:50 loki warm r13 q2_fulltext 21338.8 ms ok=true got=224914 want=224914
+2026/12/19 00:15:11 loki warm r13 q7_request_id 20923.1 ms ok=true docs=1
+2026/12/19 00:15:33 loki warm r13 q6_regex 21746.6 ms ok=true got=1275116 want=1275116
+2026/12/19 00:15:33 loki warm r13 q8_checkout_tail 31.6 ms ok=true docs=100
+2026/12/19 00:15:52 loki warm r13 q1_status_502 19395.4 ms ok=true got=127954 want=127954
+2026/12/19 00:16:29 loki warm r14 q4_top_status 37242.9 ms ok=true top=200:19892746
+2026/12/19 00:16:37 loki warm r14 q3_hour_count 7729.5 ms ok=true got=1991462 want=1991462
+2026/12/19 00:16:37 loki warm r14 q8_checkout_tail 37.5 ms ok=true docs=100
+2026/12/19 00:16:58 loki warm r14 q2_fulltext 20658.4 ms ok=true got=224914 want=224914
+2026/12/19 00:17:19 loki warm r14 q1_status_502 21557.8 ms ok=true got=127954 want=127954
+2026/12/19 00:17:40 loki warm r14 q6_regex 20344.8 ms ok=true got=1275116 want=1275116
+2026/12/19 00:18:20 loki warm r14 q5_top_uris 40719.4 ms ok=true top=/:5458548
+2026/12/19 00:18:38 loki warm r14 q7_request_id 18206.3 ms ok=true docs=1
+2026/12/19 00:18:59 loki warm r15 q2_fulltext 20490.3 ms ok=true got=224914 want=224914
+2026/12/19 00:19:39 loki warm r15 q4_top_status 39919.6 ms ok=true top=200:19892746
+2026/12/19 00:19:58 loki warm r15 q1_status_502 19221.8 ms ok=true got=127954 want=127954
+2026/12/19 00:20:43 loki warm r15 q5_top_uris 45227.1 ms ok=true top=/:5458548
+2026/12/19 00:21:07 loki warm r15 q7_request_id 23659.6 ms ok=true docs=1
+2026/12/19 00:21:15 loki warm r15 q3_hour_count 7968.1 ms ok=true got=1991462 want=1991462
+2026/12/19 00:21:15 loki warm r15 q8_checkout_tail 31.7 ms ok=true docs=100
+2026/12/19 00:21:36 loki warm r15 q6_regex 20823.4 ms ok=true got=1275116 want=1275116
+2026/12/19 00:21:55 loki warm r16 q6_regex 18773.0 ms ok=true got=1275116 want=1275116
+2026/12/19 00:22:15 loki warm r16 q1_status_502 20804.3 ms ok=true got=127954 want=127954
+2026/12/19 00:22:36 loki warm r16 q2_fulltext 20220.9 ms ok=true got=224914 want=224914
+2026/12/19 00:23:15 loki warm r16 q4_top_status 38940.8 ms ok=true top=200:19892746
+2026/12/19 00:23:22 loki warm r16 q3_hour_count 7327.7 ms ok=true got=1991462 want=1991462
+2026/12/19 00:23:41 loki warm r16 q7_request_id 18783.3 ms ok=true docs=1
+2026/12/19 00:23:41 loki warm r16 q8_checkout_tail 29.0 ms ok=true docs=100
+2026/12/19 00:24:20 loki warm r16 q5_top_uris 39575.7 ms ok=true top=/:5458548
+2026/12/19 00:24:40 loki warm r17 q1_status_502 20155.1 ms ok=true got=127954 want=127954
+2026/12/19 00:25:21 loki warm r17 q5_top_uris 40887.8 ms ok=true top=/:5458548
+2026/12/19 00:25:21 loki warm r17 q8_checkout_tail 41.1 ms ok=true docs=100
+2026/12/19 00:25:29 loki warm r17 q3_hour_count 7366.3 ms ok=true got=1991462 want=1991462
+2026/12/19 00:26:05 loki warm r17 q4_top_status 36654.1 ms ok=true top=200:19892746
+2026/12/19 00:26:25 loki warm r17 q2_fulltext 20116.5 ms ok=true got=224914 want=224914
+2026/12/19 00:26:43 loki warm r17 q7_request_id 17446.4 ms ok=true docs=1
+2026/12/19 00:27:03 loki warm r17 q6_regex 20334.2 ms ok=true got=1275116 want=1275116
+2026/12/19 00:27:24 loki warm r18 q1_status_502 20627.4 ms ok=true got=127954 want=127954
+2026/12/19 00:28:02 loki warm r18 q5_top_uris 38006.5 ms ok=true top=/:5458548
+2026/12/19 00:28:25 loki warm r18 q2_fulltext 22828.7 ms ok=true got=224914 want=224914
+2026/12/19 00:28:43 loki warm r18 q7_request_id 18494.9 ms ok=true docs=1
+2026/12/19 00:28:43 loki warm r18 q8_checkout_tail 32.2 ms ok=true docs=100
+2026/12/19 00:29:22 loki warm r18 q4_top_status 38417.7 ms ok=true top=200:19892746
+2026/12/19 00:29:41 loki warm r18 q6_regex 19212.3 ms ok=true got=1275116 want=1275116
+2026/12/19 00:29:47 loki warm r18 q3_hour_count 6470.7 ms ok=true got=1991462 want=1991462
+2026/12/19 00:30:09 loki warm r19 q1_status_502 21441.9 ms ok=true got=127954 want=127954
+2026/12/19 00:30:31 loki warm r19 q6_regex 21936.6 ms ok=true got=1275116 want=1275116
+2026/12/19 00:30:50 loki warm r19 q2_fulltext 19596.8 ms ok=true got=224914 want=224914
+2026/12/19 00:31:29 loki warm r19 q4_top_status 38877.5 ms ok=true top=200:19892746
+2026/12/19 00:32:06 loki warm r19 q5_top_uris 36880.0 ms ok=true top=/:5458548
+2026/12/19 00:32:25 loki warm r19 q7_request_id 18803.2 ms ok=true docs=1
+2026/12/19 00:32:25 loki warm r19 q8_checkout_tail 29.6 ms ok=true docs=100
+2026/12/19 00:32:32 loki warm r19 q3_hour_count 6874.9 ms ok=true got=1991462 want=1991462
+2026/12/19 00:32:51 loki warm r20 q1_status_502 19076.2 ms ok=true got=127954 want=127954
+2026/12/19 00:33:13 loki warm r20 q6_regex 21807.0 ms ok=true got=1275116 want=1275116
+2026/12/19 00:33:50 loki warm r20 q4_top_status 37628.3 ms ok=true top=200:19892746
+2026/12/19 00:34:11 loki warm r20 q2_fulltext 20512.2 ms ok=true got=224914 want=224914
+2026/12/19 00:34:48 loki warm r20 q5_top_uris 37101.2 ms ok=true top=/:5458548
+2026/12/19 00:35:07 loki warm r20 q7_request_id 18754.9 ms ok=true docs=1
+2026/12/19 00:35:15 loki warm r20 q3_hour_count 8143.9 ms ok=true got=1991462 want=1991462
+2026/12/19 00:35:15 loki warm r20 q8_checkout_tail 31.7 ms ok=true docs=100
+2026/12/19 00:35:37 loki warm r21 q1_status_502 22302.8 ms ok=true got=127954 want=127954
+2026/12/19 00:36:19 loki warm r21 q4_top_status 41354.5 ms ok=true top=200:19892746
+2026/12/19 00:36:41 loki warm r21 q2_fulltext 22042.2 ms ok=true got=224914 want=224914
+2026/12/19 00:36:41 loki warm r21 q8_checkout_tail 30.6 ms ok=true docs=100
+2026/12/19 00:36:49 loki warm r21 q3_hour_count 7911.9 ms ok=true got=1991462 want=1991462
+2026/12/19 00:37:12 loki warm r21 q6_regex 23097.8 ms ok=true got=1275116 want=1275116
+2026/12/19 00:37:54 loki warm r21 q5_top_uris 42837.4 ms ok=true top=/:5458548
+2026/12/19 00:38:17 loki warm r21 q7_request_id 22461.9 ms ok=true docs=1
+2026/12/19 00:38:39 loki warm r22 q2_fulltext 22014.6 ms ok=true got=224914 want=224914
+2026/12/19 00:38:47 loki warm r22 q3_hour_count 8033.8 ms ok=true got=1991462 want=1991462
+2026/12/19 00:38:47 loki warm r22 q8_checkout_tail 37.4 ms ok=true docs=100
+2026/12/19 00:39:33 loki warm r22 q5_top_uris 46114.1 ms ok=true top=/:5458548
+2026/12/19 00:39:54 loki warm r22 q1_status_502 21208.6 ms ok=true got=127954 want=127954
+2026/12/19 00:40:43 loki warm r22 q4_top_status 48669.8 ms ok=true top=200:19892746
+2026/12/19 00:41:05 loki warm r22 q6_regex 22099.0 ms ok=true got=1275116 want=1275116
+2026/12/19 00:41:25 loki warm r22 q7_request_id 20133.4 ms ok=true docs=1
+2026/12/19 00:42:06 loki warm r23 q4_top_status 41123.1 ms ok=true top=200:19892746
+2026/12/19 00:42:06 loki warm r23 q8_checkout_tail 48.2 ms ok=true docs=100
+2026/12/19 00:42:28 loki warm r23 q2_fulltext 22065.2 ms ok=true got=224914 want=224914
+2026/12/19 00:42:36 loki warm r23 q3_hour_count 7906.7 ms ok=true got=1991462 want=1991462
+2026/12/19 00:42:57 loki warm r23 q1_status_502 20901.2 ms ok=true got=127954 want=127954
+2026/12/19 00:43:19 loki warm r23 q6_regex 21808.1 ms ok=true got=1275116 want=1275116
+2026/12/19 00:43:38 loki warm r23 q7_request_id 18495.4 ms ok=true docs=1
+2026/12/19 00:44:19 loki warm r23 q5_top_uris 41568.9 ms ok=true top=/:5458548
+2026/12/19 00:44:19 loki warm r24 q8_checkout_tail 37.2 ms ok=true docs=100
+2026/12/19 00:44:58 loki warm r24 q4_top_status 39007.5 ms ok=true top=200:19892746
+2026/12/19 00:45:21 loki warm r24 q7_request_id 22883.5 ms ok=true docs=1
+2026/12/19 00:45:44 loki warm r24 q1_status_502 22974.5 ms ok=true got=127954 want=127954
+2026/12/19 00:45:52 loki warm r24 q3_hour_count 8302.9 ms ok=true got=1991462 want=1991462
+2026/12/19 00:46:37 loki warm r24 q5_top_uris 44333.3 ms ok=true top=/:5458548
+2026/12/19 00:47:00 loki warm r24 q6_regex 23215.2 ms ok=true got=1275116 want=1275116
+2026/12/19 00:47:23 loki warm r24 q2_fulltext 23143.3 ms ok=true got=224914 want=224914
+2026/12/19 00:47:43 loki warm r25 q1_status_502 20336.1 ms ok=true got=127954 want=127954
+2026/12/19 00:48:29 loki warm r25 q5_top_uris 45790.0 ms ok=true top=/:5458548
+2026/12/19 00:48:51 loki warm r25 q7_request_id 21496.2 ms ok=true docs=1
+2026/12/19 00:49:37 loki warm r25 q4_top_status 46044.3 ms ok=true top=200:19892746
+2026/12/19 00:49:59 loki warm r25 q2_fulltext 22415.1 ms ok=true got=224914 want=224914
+2026/12/19 00:50:10 loki warm r25 q3_hour_count 10523.0 ms ok=true got=1991462 want=1991462
+2026/12/19 00:50:10 loki warm r25 q8_checkout_tail 53.6 ms ok=true docs=100
+2026/12/19 00:50:34 loki warm r25 q6_regex 24396.4 ms ok=true got=1275116 want=1275116
+2026/12/19 00:50:42 loki warm r26 q3_hour_count 8335.0 ms ok=true got=1991462 want=1991462
+2026/12/19 00:51:28 loki warm r26 q4_top_status 45335.7 ms ok=true top=200:19892746
+2026/12/19 00:51:49 loki warm r26 q6_regex 21077.3 ms ok=true got=1275116 want=1275116
+2026/12/19 00:52:13 loki warm r26 q2_fulltext 24294.1 ms ok=true got=224914 want=224914
+2026/12/19 00:52:34 loki warm r26 q1_status_502 20838.5 ms ok=true got=127954 want=127954
+2026/12/19 00:53:18 loki warm r26 q5_top_uris 44477.1 ms ok=true top=/:5458548
+2026/12/19 00:53:39 loki warm r26 q7_request_id 20177.1 ms ok=true docs=1
+2026/12/19 00:53:39 loki warm r26 q8_checkout_tail 33.4 ms ok=true docs=100
+2026/12/19 00:54:22 loki warm r27 q4_top_status 43444.0 ms ok=true top=200:19892746
+2026/12/19 00:54:43 loki warm r27 q2_fulltext 20496.1 ms ok=true got=224914 want=224914
+2026/12/19 00:55:02 loki warm r27 q7_request_id 19635.9 ms ok=true docs=1
+2026/12/19 00:55:28 loki warm r27 q6_regex 26025.9 ms ok=true got=1275116 want=1275116
+2026/12/19 00:56:17 loki warm r27 q5_top_uris 48456.8 ms ok=true top=/:5458548
+2026/12/19 00:56:39 loki warm r27 q1_status_502 21953.5 ms ok=true got=127954 want=127954
+2026/12/19 00:56:46 loki warm r27 q3_hour_count 7728.0 ms ok=true got=1991462 want=1991462
+2026/12/19 00:56:46 loki warm r27 q8_checkout_tail 32.6 ms ok=true docs=100
+2026/12/19 00:57:33 loki warm r28 q4_top_status 46123.1 ms ok=true top=200:19892746
+2026/12/19 00:57:58 loki warm r28 q6_regex 25245.6 ms ok=true got=1275116 want=1275116
+2026/12/19 00:58:21 loki warm r28 q2_fulltext 23234.7 ms ok=true got=224914 want=224914
+2026/12/19 00:58:41 loki warm r28 q7_request_id 19728.4 ms ok=true docs=1
+2026/12/19 00:59:01 loki warm r28 q1_status_502 20087.7 ms ok=true got=127954 want=127954
+2026/12/19 00:59:01 loki warm r28 q8_checkout_tail 38.8 ms ok=true docs=100
+2026/12/19 00:59:42 loki warm r28 q5_top_uris 40821.2 ms ok=true top=/:5458548
+2026/12/19 00:59:49 loki warm r28 q3_hour_count 7020.9 ms ok=true got=1991462 want=1991462
+2026/12/19 01:00:11 loki warm r29 q7_request_id 22039.6 ms ok=true docs=1
+2026/12/19 01:00:34 loki warm r29 q2_fulltext 23002.6 ms ok=true got=224914 want=224914
+2026/12/19 01:00:42 loki warm r29 q3_hour_count 8304.9 ms ok=true got=1991462 want=1991462
+2026/12/19 01:00:42 loki warm r29 q8_checkout_tail 75.0 ms ok=true docs=100
+2026/12/19 01:01:04 loki warm r29 q6_regex 21585.6 ms ok=true got=1275116 want=1275116
+2026/12/19 01:01:26 loki warm r29 q1_status_502 21849.6 ms ok=true got=127954 want=127954
+2026/12/19 01:02:10 loki warm r29 q5_top_uris 44374.2 ms ok=true top=/:5458548
+2026/12/19 01:02:52 loki warm r29 q4_top_status 41954.1 ms ok=true top=200:19892746

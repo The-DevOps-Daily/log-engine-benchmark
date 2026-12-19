@@ -1,0 +1,66 @@
+[
+  {
+    "id": "q1_status_502",
+    "name": "Exact field match: status = 502",
+    "shape": "count",
+    "es": {"body": {"size": 0, "track_total_hits": true, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{START}}", "lt": "{{END}}"}}}, {"term": {"status": 502}}]}}}},
+    "loki": {"type": "instant", "time": "{{END}}", "query": "sum(count_over_time({kind=\"access\"} |= `\"status\":502,` | json status=\"status\" | status=\"502\" [24h]))"},
+    "oo": {"start": "{{START}}", "end": "{{END}}", "size": 1, "sql": "SELECT count(*) AS c FROM \"nginx\" WHERE status = 502"}
+  },
+  {
+    "id": "q2_fulltext",
+    "name": "Full-text search: the word timeout anywhere",
+    "shape": "count",
+    "es": {"body": {"size": 0, "track_total_hits": true, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{START}}", "lt": "{{END}}"}}}, {"match": {"message": "timeout"}}]}}}},
+    "loki": {"type": "instant", "time": "{{END}}", "query": "sum(count_over_time({env=\"prod\"} |= `timeout` [24h]))"},
+    "oo": {"start": "{{START}}", "end": "{{END}}", "size": 1, "sql": "SELECT count(*) AS c FROM \"nginx\" WHERE match_all('timeout')"}
+  },
+  {
+    "id": "q3_hour_count",
+    "name": "Time-range count: all lines in one hour",
+    "shape": "count",
+    "es": {"body": {"size": 0, "track_total_hits": true, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{HOUR_START}}", "lt": "{{HOUR_END}}"}}}]}}}},
+    "loki": {"type": "instant", "time": "{{HOUR_END}}", "query": "sum(count_over_time({env=\"prod\"}[1h]))"},
+    "oo": {"start": "{{HOUR_START}}", "end": "{{HOUR_END}}", "size": 1, "sql": "SELECT count(*) AS c FROM \"nginx\""}
+  },
+  {
+    "id": "q4_top_status",
+    "name": "Top-N: requests by status",
+    "shape": "groups",
+    "es": {"body": {"size": 0, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{START}}", "lt": "{{END}}"}}}]}}, "aggs": {"g": {"terms": {"field": "status", "size": 10}}}}},
+    "loki": {"type": "instant", "time": "{{END}}", "query": "topk(10, sum by (status) (count_over_time({kind=\"access\"} | json status=\"status\" [24h])))"},
+    "oo": {"start": "{{START}}", "end": "{{END}}", "size": 10, "sql": "SELECT status AS k, count(*) AS c FROM \"nginx\" WHERE kind = 'access' GROUP BY k ORDER BY c DESC LIMIT 10"}
+  },
+  {
+    "id": "q5_top_uris",
+    "name": "Top-N: 10 busiest URIs",
+    "shape": "groups",
+    "es": {"body": {"size": 0, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{START}}", "lt": "{{END}}"}}}]}}, "aggs": {"g": {"terms": {"field": "uri", "size": 10}}}}},
+    "loki": {"type": "instant", "time": "{{END}}", "query": "topk(10, sum by (uri) (count_over_time({kind=\"access\"} | json uri=\"uri\" [24h])))"},
+    "oo": {"start": "{{START}}", "end": "{{END}}", "size": 10, "sql": "SELECT uri AS k, count(*) AS c FROM \"nginx\" WHERE kind = 'access' GROUP BY k ORDER BY c DESC LIMIT 10"}
+  },
+  {
+    "id": "q6_regex",
+    "name": "Regex: /api/v[12]/users/<id>/orders",
+    "shape": "count",
+    "es": {"body": {"size": 0, "track_total_hits": true, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{START}}", "lt": "{{END}}"}}}, {"regexp": {"uri": {"value": "/api/v[12]/users/[0-9]+/orders"}}}]}}}},
+    "loki": {"type": "instant", "time": "{{END}}", "query": "sum(count_over_time({kind=\"access\"} |= `/users/` | json uri=\"uri\" | uri=~`/api/v[12]/users/[0-9]+/orders` [24h]))"},
+    "oo": {"start": "{{START}}", "end": "{{END}}", "size": 1, "sql": "SELECT count(*) AS c FROM \"nginx\" WHERE re_match(uri, '^/api/v[12]/users/[0-9]+/orders$')"}
+  },
+  {
+    "id": "q7_request_id",
+    "name": "High-cardinality filter: one request_id in 30M lines",
+    "shape": "docs",
+    "es": {"body": {"size": 100, "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{START}}", "lt": "{{END}}"}}}, {"term": {"request_id": "{{REQUEST_ID}}"}}]}}}},
+    "loki": {"type": "range", "start": "{{START}}", "end": "{{END}}", "limit": 100, "direction": "backward", "query": "{env=\"prod\"} |= `{{REQUEST_ID}}`"},
+    "oo": {"start": "{{START}}", "end": "{{END}}", "size": 100, "sql": "SELECT * FROM \"nginx\" WHERE request_id = '{{REQUEST_ID}}'"}
+  },
+  {
+    "id": "q8_checkout_tail",
+    "name": "Recent tail: newest 100 lines of one app, last 15 min",
+    "shape": "docs",
+    "es": {"body": {"size": 100, "sort": [{"@timestamp": "desc"}], "query": {"bool": {"filter": [{"range": {"@timestamp": {"gte": "{{TAIL_START}}", "lt": "{{END}}"}}}, {"term": {"app": "checkout"}}]}}}},
+    "loki": {"type": "range", "start": "{{TAIL_START}}", "end": "{{END}}", "limit": 100, "direction": "backward", "query": "{app=\"checkout\"}"},
+    "oo": {"start": "{{TAIL_START}}", "end": "{{END}}", "size": 100, "sql": "SELECT * FROM \"nginx\" WHERE app = 'checkout' ORDER BY _timestamp DESC LIMIT 100"}
+  }
+]

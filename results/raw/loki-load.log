@@ -1,0 +1,46 @@
+2026/12/18 22:57:47 1230000 lines, 122944 lines/s, retries 0
+2026/12/18 22:57:57 2490000 lines, 124446 lines/s, retries 0
+2026/12/18 22:58:07 3540000 lines, 117975 lines/s, retries 0
+2026/12/18 22:58:17 4710000 lines, 117745 lines/s, retries 0
+2026/12/18 22:58:27 5830000 lines, 116598 lines/s, retries 0
+2026/12/18 22:58:37 6940000 lines, 115664 lines/s, retries 0
+2026/12/18 22:58:47 8070000 lines, 115284 lines/s, retries 0
+2026/12/18 22:58:57 9260000 lines, 115749 lines/s, retries 0
+2026/12/18 22:59:07 10410000 lines, 115647 lines/s, retries 0
+2026/12/18 22:59:17 11530000 lines, 115291 lines/s, retries 0
+2026/12/18 22:59:27 12770000 lines, 116091 lines/s, retries 0
+2026/12/18 22:59:37 13940000 lines, 116166 lines/s, retries 0
+2026/12/18 22:59:47 15080000 lines, 115999 lines/s, retries 0
+2026/12/18 22:59:57 16290000 lines, 116357 lines/s, retries 0
+2026/12/18 23:00:07 17190000 lines, 114584 lines/s, retries 0
+2026/12/18 23:00:17 18100000 lines, 113125 lines/s, retries 0
+2026/12/18 23:00:27 19150000 lines, 112645 lines/s, retries 0
+2026/12/18 23:00:37 20120000 lines, 111777 lines/s, retries 0
+2026/12/18 23:00:47 21170000 lines, 111421 lines/s, retries 0
+2026/12/18 23:00:57 22370000 lines, 111837 lines/s, retries 0
+2026/12/18 23:01:07 23440000 lines, 111618 lines/s, retries 0
+2026/12/18 23:01:17 24490000 lines, 111318 lines/s, retries 0
+2026/12/18 23:01:27 25690000 lines, 111690 lines/s, retries 0
+2026/12/18 23:01:37 26820000 lines, 111750 lines/s, retries 0
+2026/12/18 23:01:47 27930000 lines, 111715 lines/s, retries 0
+2026/12/18 23:01:57 29040000 lines, 111692 lines/s, retries 0
+{
+  "batch_lines": 10000,
+  "batch_ms_max": 1512.459,
+  "batch_ms_p50": 554.185,
+  "batch_ms_p95": 885.067,
+  "batches": 3000,
+  "code_stamp": "0b6b44f839cca9f8",
+  "dataset_sha256": "21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953",
+  "engine": "loki",
+  "failed_docs": 0,
+  "finished_unix": 1797634926,
+  "lines": 30000000,
+  "lines_per_sec": 111731.57296404606,
+  "raw_bytes": 12254127416,
+  "raw_mb_per_sec": 45.63909771638404,
+  "retries": 0,
+  "seconds": 268.500650301,
+  "started_unix": 1797634657,
+  "workers": 8
+}

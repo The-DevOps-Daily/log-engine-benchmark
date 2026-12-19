@@ -1,0 +1,258 @@
+# engine=oo phase=warm dataset_sha256=21b881113813ad7161361d4c53b8443dc0007764c7f29a98bdb1768011bf2953 code_stamp=0b6b44f839cca9f8 started=2026-12-19T01:27:39Z
+engine,phase,round,query,ms,engine_ms,ok,http,reset_ms,detail
+oo,warmup,0,q2_fulltext,37.31,27.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q7_request_id,83.39,81.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q5_top_uris,893.91,891.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q4_top_status,660.02,657.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q1_status_502,176.15,173.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q3_hour_count,13.72,11.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q8_checkout_tail,39.91,33.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warmup,0,q6_regex,963.58,960.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q6_regex,977.86,975.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q2_fulltext,26.16,22.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q3_hour_count,12.71,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q5_top_uris,862.06,859.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q8_checkout_tail,59.76,54.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q1_status_502,205.14,202.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q4_top_status,712.03,709.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warmup,1,q7_request_id,57.21,55.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q3_hour_count,13.64,11.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q1_status_502,187.34,184.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q5_top_uris,896.58,894.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q2_fulltext,22.49,20.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q7_request_id,61.28,58.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q8_checkout_tail,37.00,31.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q4_top_status,686.96,684.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,0,q6_regex,962.61,959.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q1_status_502,246.21,243.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q6_regex,1066.57,1015.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q8_checkout_tail,49.60,42.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q7_request_id,92.86,89.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q3_hour_count,13.27,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q4_top_status,742.13,739.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q5_top_uris,914.98,911.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,1,q2_fulltext,34.83,32.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q3_hour_count,11.93,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q4_top_status,720.83,717.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q7_request_id,85.58,82.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q6_regex,1078.44,1075.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q2_fulltext,19.82,17.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q1_status_502,201.89,199.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q5_top_uris,902.17,898.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,2,q8_checkout_tail,39.66,34.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q2_fulltext,27.10,24.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q4_top_status,682.63,680.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q8_checkout_tail,40.44,35.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q7_request_id,62.97,60.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q5_top_uris,849.90,847.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q6_regex,1012.65,1009.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q3_hour_count,12.93,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,3,q1_status_502,191.10,188.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q1_status_502,216.99,214.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q6_regex,942.44,940.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q4_top_status,694.04,692.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q2_fulltext,20.62,18.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q5_top_uris,880.51,877.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q3_hour_count,12.88,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q8_checkout_tail,42.47,36.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,4,q7_request_id,82.05,79.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q7_request_id,66.40,64.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q3_hour_count,12.54,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q5_top_uris,1176.07,1173.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q2_fulltext,60.00,57.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q6_regex,1280.59,1274.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q1_status_502,308.15,305.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q4_top_status,869.05,866.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,5,q8_checkout_tail,54.34,45.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q1_status_502,255.00,248.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q6_regex,1058.87,1055.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q7_request_id,67.67,65.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q4_top_status,835.75,833.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q2_fulltext,24.76,22.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q3_hour_count,12.47,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q5_top_uris,973.27,970.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,6,q8_checkout_tail,46.81,41.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q2_fulltext,23.56,20.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q5_top_uris,967.94,962.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q3_hour_count,13.24,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q1_status_502,286.05,281.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q8_checkout_tail,56.37,49.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q4_top_status,1056.50,1053.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q6_regex,1158.31,1155.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,7,q7_request_id,110.22,104.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q6_regex,1123.81,1118.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q8_checkout_tail,43.27,37.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q5_top_uris,920.27,917.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q7_request_id,69.70,66.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q2_fulltext,28.16,25.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q3_hour_count,10.27,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q1_status_502,201.85,199.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,8,q4_top_status,688.87,685.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q7_request_id,69.89,67.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q2_fulltext,24.22,21.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q1_status_502,235.27,232.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q4_top_status,738.14,734.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q3_hour_count,19.19,16.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q8_checkout_tail,62.13,55.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q5_top_uris,1024.17,1019.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,9,q6_regex,991.49,989.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q4_top_status,641.66,638.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q1_status_502,191.04,188.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q5_top_uris,869.62,867.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q3_hour_count,10.78,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q8_checkout_tail,42.57,36.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q7_request_id,54.65,51.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q2_fulltext,21.46,19.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,10,q6_regex,990.23,988.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q7_request_id,64.01,61.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q8_checkout_tail,39.44,34.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q1_status_502,234.61,232.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q6_regex,1005.16,1002.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q4_top_status,657.03,654.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q2_fulltext,21.11,19.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q3_hour_count,10.54,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,11,q5_top_uris,855.16,852.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q6_regex,940.08,937.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q4_top_status,678.09,675.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q2_fulltext,20.50,18.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q5_top_uris,831.26,828.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q7_request_id,58.86,56.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q1_status_502,200.41,198.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q3_hour_count,11.56,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,12,q8_checkout_tail,40.48,34.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q7_request_id,60.11,57.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q5_top_uris,784.72,782.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q4_top_status,638.23,635.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q6_regex,930.37,928.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q3_hour_count,10.29,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q2_fulltext,23.21,20.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q1_status_502,176.38,174.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,13,q8_checkout_tail,38.59,33.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q4_top_status,653.73,650.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q2_fulltext,25.07,22.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q1_status_502,201.05,198.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q8_checkout_tail,40.98,35.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q5_top_uris,840.34,837.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q3_hour_count,11.96,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q6_regex,990.25,985.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,14,q7_request_id,79.71,77.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q7_request_id,63.13,60.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q2_fulltext,26.59,24.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q1_status_502,192.02,188.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q5_top_uris,844.61,842.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q6_regex,939.89,937.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q4_top_status,649.29,647.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q8_checkout_tail,47.86,43.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,15,q3_hour_count,10.75,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q7_request_id,60.30,58.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q8_checkout_tail,41.54,35.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q4_top_status,666.15,663.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q2_fulltext,21.94,19.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q1_status_502,209.61,207.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q3_hour_count,22.61,19.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q5_top_uris,834.91,832.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,16,q6_regex,1019.86,1017.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q1_status_502,181.72,179.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q4_top_status,632.82,630.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q3_hour_count,10.44,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q2_fulltext,23.44,21.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q5_top_uris,894.52,892.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q6_regex,967.52,965.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q8_checkout_tail,40.37,35.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,17,q7_request_id,65.45,63.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q1_status_502,199.77,197.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q5_top_uris,838.47,836.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q2_fulltext,21.31,19.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q4_top_status,634.80,632.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q7_request_id,60.95,58.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q8_checkout_tail,36.90,31.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q3_hour_count,11.26,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,18,q6_regex,922.62,920.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q7_request_id,74.83,72.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q8_checkout_tail,43.64,38.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q5_top_uris,817.13,814.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q2_fulltext,20.07,18.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q1_status_502,177.15,175.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q3_hour_count,10.94,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q6_regex,898.63,896.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,19,q4_top_status,652.84,650.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q4_top_status,629.76,627.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q5_top_uris,812.03,809.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q2_fulltext,20.09,17.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q3_hour_count,10.94,8.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q6_regex,974.75,972.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q1_status_502,191.75,189.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q7_request_id,62.60,60.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,20,q8_checkout_tail,39.41,34.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q3_hour_count,10.00,7.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q5_top_uris,797.25,795.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q6_regex,934.89,932.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q7_request_id,62.77,60.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q8_checkout_tail,41.93,36.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q2_fulltext,21.39,19.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q1_status_502,193.37,190.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,21,q4_top_status,614.48,612.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q5_top_uris,810.35,807.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q8_checkout_tail,38.27,32.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q6_regex,945.17,942.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q2_fulltext,26.07,23.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q1_status_502,191.83,189.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q3_hour_count,11.99,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q4_top_status,654.14,651.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,22,q7_request_id,54.94,52.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q7_request_id,65.39,62.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q5_top_uris,861.82,858.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q6_regex,955.32,952.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q3_hour_count,12.55,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q2_fulltext,24.63,22.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q4_top_status,652.89,650.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q1_status_502,220.32,218.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,23,q8_checkout_tail,48.89,41.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q7_request_id,80.41,77.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q8_checkout_tail,45.19,40.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q3_hour_count,11.82,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q5_top_uris,854.01,851.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q4_top_status,637.56,635.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q6_regex,955.78,953.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q1_status_502,202.50,200.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,24,q2_fulltext,24.81,22.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q5_top_uris,857.57,855.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q2_fulltext,21.96,19.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q4_top_status,638.11,635.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q8_checkout_tail,37.31,32.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q6_regex,1066.35,1063.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q3_hour_count,15.39,11.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q7_request_id,88.68,74.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,25,q1_status_502,203.47,200.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q6_regex,1107.53,1103.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q7_request_id,103.24,90.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q3_hour_count,15.17,12.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q2_fulltext,43.91,37.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q4_top_status,728.12,725.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q1_status_502,196.56,194.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q5_top_uris,872.03,869.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,26,q8_checkout_tail,39.72,32.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q6_regex,950.97,948.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q3_hour_count,11.45,9.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q1_status_502,195.27,193.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q4_top_status,671.77,669.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q7_request_id,77.85,74.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q2_fulltext,23.85,21.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q5_top_uris,853.74,851.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,27,q8_checkout_tail,38.05,33.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q8_checkout_tail,43.23,37.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q5_top_uris,825.02,822.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q7_request_id,65.46,62.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q3_hour_count,13.71,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q4_top_status,714.41,711.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q6_regex,952.76,945.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q1_status_502,207.12,204.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,28,q2_fulltext,24.11,20.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q2_fulltext,22.95,20.00,true,200,NaN,got=224914 want=224914 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q8_checkout_tail,40.45,35.00,true,200,NaN,docs=100 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q1_status_502,216.76,180.00,true,200,NaN,got=127954 want=127954 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q4_top_status,659.88,657.00,true,200,NaN,top=200:19892746 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q7_request_id,64.97,62.00,true,200,NaN,docs=1 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q6_regex,988.73,985.00,true,200,NaN,got=1275116 want=1275116 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q3_hour_count,13.25,10.00,true,200,NaN,got=1991462 want=1991462 result_cache_ratio=0 cached_ratio=0
+oo,warm,29,q5_top_uris,824.50,821.00,true,200,NaN,top=/:5458548 result_cache_ratio=0 cached_ratio=0
